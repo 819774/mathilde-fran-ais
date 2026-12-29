@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathilde Français · Français 2º Primaria · Passe-passe</title>
+<meta name="description" content="Français 2º de Primaria (Aragón) : unités 4, 5 et 6 de Passe-passe, diaporamas, 10 fiches par unité, FIE et évaluation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Caveat+Brush&family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='12' width='52' height='40' rx='8' fill='%23fff' stroke='%2322312a' stroke-width='4'/%3E%3Crect x='8' y='14' width='16' height='36' fill='%232563c9'/%3E%3Crect x='40' y='14' width='16' height='36' fill='%23e8553d'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#f7f8ef; --paper2:#ecefdc; --ink:#22312a; --ink2:#566459; --line:#d6dcc3;
+  --green:#7cb342; --leaf:#3f8f4f; --sky:#59a9d8; --sun:#f2b134; --red:#e8553d; --earth:#a0673b; --blue:#2f7fc1; --violet:#7b5ea7;
+  --nat:#3f8f4f; --soc:#d9822b;
+  --shadow:0 2px 0 rgba(34,49,42,.06), 0 10px 30px -12px rgba(34,49,42,.25);
+  --r:20px;
+  --f-title:'Fredoka', 'Trebuchet MS', sans-serif; --f-hand:'Caveat Brush', 'Comic Sans MS', cursive; --f-body:'Nunito', system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--f-body);color:var(--ink);background:var(--paper);line-height:1.55;font-size:16.5px;
+  background-image:
+   radial-gradient(circle at 8% 6%, rgba(124,179,66,.14) 0 170px, transparent 171px),
+   radial-gradient(circle at 95% 20%, rgba(89,169,216,.12) 0 220px, transparent 221px),
+   radial-gradient(circle at 75% 98%, rgba(242,177,52,.13) 0 200px, transparent 201px);
+  background-attachment:fixed;}
+a{color:var(--blue)}
+button{font-family:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+/* bilingual */
+.es{display:block;font-family:var(--f-body);font-size:.8em;font-weight:600;font-style:italic;color:#7f8a7c;line-height:1.35;margin-top:3px;letter-spacing:0;text-transform:none}
+.es::before{content:"ES · ";font-style:normal;font-weight:900;font-size:.85em;color:#b9a36b;letter-spacing:.5px}
+.es.nob::before{content:""}
+.es.lg{font-size:.45em;margin-top:6px}
+.es.blk{font-size:14px;border-top:1.5px dashed var(--line);padding-top:8px;margin-top:10px}
+.nes{display:block;font-size:10px;font-weight:700;font-style:italic;opacity:.65;line-height:1;margin-top:1px}
+h4 .hb{display:flex;flex-direction:column}
+h4 .es{font-size:.5em;margin:0}
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(247,248,239,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:2px dashed var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:70px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.logo svg{width:46px;height:46px;transition:transform .4s}
+.logo:hover svg{transform:rotate(-14deg) scale(1.06)}
+.logo b{font-family:var(--f-title);font-weight:700;font-size:27px;line-height:1;letter-spacing:-.3px}
+.logo b span{color:var(--leaf)}
+.logo small{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--ink2);font-weight:800}
+nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{text-decoration:none;color:var(--ink);font-weight:800;font-size:14.5px;padding:7px 12px;border-radius:999px;transition:.2s;white-space:nowrap;text-align:center;line-height:1.15}
+nav.main a:hover{background:var(--paper2)}
+nav.main a.on{background:var(--ink);color:var(--paper)}
+nav.main a.prof{border:2px solid var(--ink)}
+nav.main a.prof.on{background:var(--leaf);border-color:var(--leaf)}
+.burger{display:none;margin-left:auto;background:none;border:2px solid var(--ink);border-radius:12px;padding:7px 10px;cursor:pointer;font-weight:800}
+@media(max-width:940px){
+  .burger{display:block}
+  nav.main{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);flex-direction:column;padding:12px 20px 18px;border-bottom:2px dashed var(--line)}
+  nav.main.open{display:flex}
+  nav.main a{padding:11px 14px}
+}
+main{min-height:70vh;padding-bottom:60px}
+.view{animation:fadein .45s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* hero */
+.hero{padding:54px 0 34px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.kicker{font-family:var(--f-hand);font-size:25px;color:var(--leaf);transform:rotate(-2deg);display:inline-block}
+h1.big{font-family:var(--f-title);font-weight:700;font-size:clamp(46px,7.6vw,94px);line-height:.95;margin:6px 0 14px;letter-spacing:-2px}
+h1.big em{font-style:normal;color:var(--leaf);position:relative}
+h1.big em::after{content:"";position:absolute;left:-4px;right:-4px;bottom:6px;height:16px;background:var(--sun);opacity:.45;z-index:-1;border-radius:8px;transform:rotate(-1.5deg)}
+.lead{font-size:19px;color:var(--ink2);max-width:580px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:2.5px solid var(--ink);background:var(--paper);color:var(--ink);padding:11px 18px;border-radius:999px;font-weight:800;font-size:15px;cursor:pointer;text-decoration:none;transition:transform .15s, box-shadow .15s;box-shadow:3px 3px 0 var(--ink)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.green{background:var(--leaf);color:#fff}
+.btn.sun{background:var(--sun)}
+.btn.sky{background:var(--sky);color:#fff}
+.btn.red{background:var(--red);color:#fff}
+.btn.sm{padding:7px 12px;font-size:13.5px;box-shadow:2px 2px 0 var(--ink)}
+.btn.ghost{box-shadow:none;border-style:dashed}
+.btn small{opacity:.75;font-style:italic;font-weight:700}
+.earth{position:relative;aspect-ratio:1/1;max-width:420px;margin:0 auto;width:100%}
+.earth svg{width:100%;height:100%;filter:drop-shadow(0 18px 24px rgba(34,49,42,.18))}
+.spin{animation:spin 60s linear infinite;transform-origin:200px 200px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+section.block{padding:30px 0}
+h2.sec{font-family:var(--f-title);font-weight:700;font-size:clamp(30px,4.4vw,46px);margin:0 0 6px;letter-spacing:-.8px}
+h2.sec .hand{font-family:var(--f-hand);font-weight:400;color:var(--leaf);font-size:.8em;margin-left:6px;letter-spacing:0}
+.sub{color:var(--ink2);margin:0 0 22px;max-width:780px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;font-weight:800;padding:5px 11px;border-radius:999px;background:var(--paper2);border:1.5px solid var(--line);color:var(--ink)}
+.chip .es{display:inline;font-size:.85em;margin:0 0 0 4px}
+.chip .es::before{content:"/ "}
+.chip.t1{background:#fde4df;border-color:#f3b4a7}.chip.t2{background:#e2f1d8;border-color:#a9d38e}.chip.t3{background:#dcecf7;border-color:#a3cbe8}
+.chip.nat{background:#e2f1d8;border-color:var(--nat);color:#24602f}.chip.soc{background:#fbe8d3;border-color:var(--soc);color:#8a4a0c}
+.banner{border:2.5px dashed var(--leaf);background:#eef7e4;border-radius:var(--r);padding:16px 20px;display:flex;gap:14px;align-items:flex-start}
+.banner .em{font-size:30px;line-height:1}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.g4{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:#fffffa;border:2px solid var(--ink);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);position:relative}
+.card h4{font-family:var(--f-title);font-weight:600;font-size:25px;margin:0 0 12px;display:flex;align-items:center;gap:10px;line-height:1.05}
+.card h4 .ic{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:20px;border:2px solid var(--ink);flex-shrink:0;background:var(--paper2)}
+.ucard{cursor:pointer;text-decoration:none;color:inherit;display:flex;flex-direction:column;padding:0;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.3,1.3), box-shadow .25s}
+.ucard:hover{transform:translateY(-6px) scale(1.015);box-shadow:8px 10px 0 var(--ink)}
+.ucard .art{height:150px;display:flex;align-items:center;justify-content:center;border-bottom:2px solid var(--ink);position:relative;font-size:76px;overflow:hidden}
+.ucard .art::before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:rgba(255,255,255,.35);right:-40px;bottom:-70px}
+.ucard .art span.e{position:relative;filter:drop-shadow(0 6px 0 rgba(0,0,0,.12));transition:transform .3s}
+.ucard:hover .art span.e{transform:scale(1.12) rotate(-6deg)}
+.ucard .num{position:absolute;top:10px;left:12px;font-family:var(--f-title);font-weight:700;font-size:22px;background:var(--paper);border:2px solid var(--ink);border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.ucard .pg{position:absolute;top:12px;right:12px;font-weight:800;font-size:12px;background:var(--ink);color:var(--paper);padding:4px 10px;border-radius:999px}
+.ucard .body{padding:15px 18px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.ucard h3{font-family:var(--f-title);font-weight:600;font-size:22px;margin:0;line-height:1.1}
+.ucard h3 .es{font-size:.66em}
+.ucard p{margin:0;color:var(--ink2);font-size:14.5px}
+.ucard .meta{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap}
+.rev{border-style:dashed}
+.ucard .now{position:absolute;bottom:0;left:0;right:0;display:flex;gap:4px;justify-content:center;padding:4px;background:rgba(34,49,42,.8)}
+.ucard .now b{font-size:11px;color:#fff;background:var(--cls);padding:2px 8px;border-radius:6px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+.filters button{border:2px solid var(--ink);background:transparent;padding:7px 14px;border-radius:999px;font-weight:800;cursor:pointer;font-size:14px}
+.filters button.on{background:var(--ink);color:var(--paper)}
+.tri-head{display:flex;align-items:center;gap:12px;margin:30px 0 14px}
+.tri-head h3{font-family:var(--f-title);font-weight:700;font-size:26px;margin:0}
+.tri-head .ln{flex:1;height:3px;background:repeating-linear-gradient(90deg,var(--ink) 0 10px,transparent 10px 16px)}
+/* detail */
+.back{display:inline-flex;gap:6px;align-items:center;font-weight:800;text-decoration:none;color:var(--ink2);margin-top:18px}
+.dhero{display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:center;padding:30px 0 10px}
+@media(max-width:860px){.dhero{grid-template-columns:1fr}.dhero .bigico{max-width:150px;font-size:84px;order:-1;border-radius:26px}}
+.dhero .bigico{aspect-ratio:1/1;border:3px solid var(--ink);border-radius:36px;display:flex;align-items:center;justify-content:center;font-size:140px;box-shadow:8px 8px 0 var(--ink);transform:rotate(2deg);position:relative;overflow:hidden}
+.dhero .bigico::after{content:"";position:absolute;width:70%;height:70%;border-radius:50%;background:rgba(255,255,255,.3);right:-20%;top:-20%}
+.ptitle{font-family:var(--f-title);font-weight:700;font-size:clamp(36px,5.6vw,62px);line-height:1;margin:10px 0 8px;letter-spacing:-1.2px}
+.ptitle .es{font-size:.45em}
+.ods{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:6px 12px;font-weight:800;font-size:14px}
+.ods i{font-style:normal;background:var(--ink);color:#fff;border-radius:8px;padding:2px 7px;font-size:12px}
+.actionbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--ink);color:var(--paper);border-radius:var(--r);padding:16px 20px;margin:22px 0}
+.actionbar .t{font-weight:800;margin-right:auto;display:flex;align-items:center;gap:10px}
+.actionbar .btn{box-shadow:2px 2px 0 rgba(255,255,255,.35);border-color:var(--paper)}
+.dgrid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.dgrid > .card{grid-column:span 6}
+.dgrid > .card.full{grid-column:span 12}
+@media(max-width:900px){.dgrid > .card{grid-column:span 12}}
+.discover{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.dis{border:2px solid var(--ink);border-radius:18px;padding:14px 16px;background:var(--uc2,#f4f7ea)}
+.dis .e{font-size:44px;line-height:1}
+.dis b{display:block;font-family:var(--f-title);font-size:21px;margin:6px 0 2px;font-weight:600}
+.dis p{margin:0;font-size:17px}
+.retiens{border:3px solid var(--ink);border-radius:20px;padding:16px 20px;background:var(--sun);font-size:19px;font-weight:700;position:relative}
+.retiens::before{content:"⭐ Je retiens";display:block;font-family:var(--f-hand);font-size:24px;font-weight:400;margin-bottom:4px}
+.retiens .es{color:#5b4a1c}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.vocab div{background:var(--paper2);border-radius:14px;padding:10px 12px;border:1.5px solid var(--line);text-align:center}
+.vocab .e{font-size:36px;display:block;line-height:1.1}
+.vocab b{display:block;font-size:16.5px;margin-top:4px}
+.vocab span{color:var(--ink2);font-size:13.5px;font-style:italic}
+.quiz{display:grid;gap:10px}
+.qrow{display:flex;align-items:center;gap:12px;border:2px solid var(--ink);border-radius:16px;padding:10px 14px;background:#fff;flex-wrap:wrap}
+.qrow .q{flex:1;min-width:200px;font-weight:700;font-size:16.5px}
+.qrow .q .es{font-weight:600}
+.qrow button{border:2.5px solid var(--ink);border-radius:12px;padding:8px 12px;font-weight:900;cursor:pointer;background:#fff;font-size:15px}
+.qrow button.ok{background:#bfe3a5}.qrow button.ko{background:#f6b3a6}
+.qrow .fb{font-size:22px;width:30px}
+.mission{border:3px solid var(--ink);border-radius:22px;padding:18px 20px;background:linear-gradient(135deg,#eaf6df,#fff);display:flex;gap:16px;align-items:flex-start}
+.mission .e{font-size:48px;line-height:1}
+.mission b{font-family:var(--f-title);font-size:22px;font-weight:600}
+ul.dots{padding:0;margin:0;list-style:none}
+ul.dots li{padding:6px 0 6px 26px;position:relative}
+ul.dots li::before{content:"";position:absolute;left:4px;top:13px;width:11px;height:11px;border-radius:50%;background:var(--uc,var(--leaf));box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--ink)}
+table.rub{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}
+table.rub th, table.rub td{padding:10px;border-bottom:1.5px solid var(--line);vertical-align:top;text-align:left}
+table.rub thead th{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.4px;background:var(--paper2)}
+table.rub td:first-child{font-weight:800;width:22%}
+.lv1{color:#b23a26}.lv2{color:#a6731a}.lv3{color:#2e7a3a}.lv4{color:#2f5f9a}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.atag{display:inline-block;font-size:10.5px;font-weight:900;border-radius:6px;padding:1px 6px;margin-right:4px;vertical-align:1px;color:#fff}
+.atag.N{background:var(--nat)}.atag.S{background:var(--soc)}
+/* horaire */
+table.hor{width:100%;border-collapse:separate;border-spacing:4px;font-size:14px}
+table.hor th{font-family:var(--f-title);font-weight:600;font-size:15px;padding:6px}
+table.hor td{border-radius:12px;padding:10px 8px;text-align:center;font-weight:800;background:#fff;border:1.5px dashed var(--line);min-width:90px}
+table.hor td.h{background:transparent;border:none;font-weight:700;color:var(--ink2);white-space:nowrap}
+table.hor td.nat{background:#dff0d2;border:2px solid var(--nat)}
+table.hor td.soc{background:#fbe6cf;border:2px solid var(--soc)}
+table.hor td.fr{background:#e4e1f3;border:1.5px solid #b7b0dd;font-weight:700;color:#4b4386}
+table.hor td.pl{background:#fdf3c4;border:1.5px solid #e6cf5a;font-weight:700}
+table.hor td.nl{background:#f9d9d3;border:1.5px solid #e9a597;font-weight:700;color:#8c3021}
+table.hor td.rec{background:var(--paper2);border:none;letter-spacing:6px;color:var(--ink2)}
+table.hor td small{display:block;font-weight:700;font-size:11px;opacity:.75}
+.clsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.clsbox{border:2.5px solid var(--ink);border-radius:var(--r);padding:16px;background:#fff;border-top:10px solid var(--cls)}
+.clsbox h3{font-family:var(--f-title);font-size:26px;margin:0 0 8px}
+.clsbox li{margin:4px 0}
+/* timeline */
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:12px;top:4px;bottom:4px;width:4px;border-radius:4px;background:repeating-linear-gradient(var(--ink) 0 8px, transparent 8px 14px)}
+.tl{position:relative;margin-bottom:26px}
+.tl::before{content:"";position:absolute;left:-30px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--mc);border:3px solid var(--ink)}
+.tl h3{font-family:var(--f-title);font-weight:700;font-size:25px;margin:0 0 4px}
+.tl .note{color:var(--ink2);font-size:14.5px;margin:0 0 10px}
+.tl-items{display:flex;flex-wrap:wrap;gap:10px}
+.tl-items a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:14px;padding:8px 14px 8px 8px;font-weight:800;box-shadow:3px 3px 0 var(--ink);transition:.15s}
+.tl-items a:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.tl-items a i{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:22px;border:2px solid var(--ink)}
+/* curriculum */
+.ce-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ce{border:2px solid var(--ink);border-radius:var(--r);padding:14px 16px;background:#fff;border-left:10px solid var(--cc)}
+.ce .code{font-family:var(--f-title);font-weight:700;font-size:20px;color:var(--cc)}
+table.map{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff;border:2px solid var(--ink)}
+table.map th,table.map td{border-bottom:1.5px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top}
+table.map thead th{background:var(--ink);color:var(--paper);font-size:13px}
+/* modal & toast */
+.modal{position:fixed;inset:0;background:rgba(34,49,42,.55);display:none;align-items:center;justify-content:center;z-index:100;padding:20px;backdrop-filter:blur(3px)}
+.modal.open{display:flex}
+.modal .box{background:var(--paper);border:3px solid var(--ink);border-radius:24px;padding:28px;max-width:420px;width:100%;box-shadow:10px 10px 0 var(--ink);animation:pop .35s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes pop{from{transform:scale(.85) rotate(-3deg);opacity:0}to{transform:none;opacity:1}}
+.box h3{font-family:var(--f-title);font-weight:700;font-size:28px;margin:6px 0}
+.field{width:100%;padding:12px 14px;border:2.5px solid var(--ink);border-radius:14px;font-size:16px;font-family:inherit;background:#fff;color:var(--ink)}
+.field:focus{outline:3px solid var(--sun);outline-offset:1px}
+select.field{width:auto;min-width:160px;padding:9px 12px;cursor:pointer}
+.err{color:var(--red);font-weight:800;font-size:14px;min-height:20px;margin:6px 0}
+.shake{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.toast{visibility:hidden;position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(120px);background:var(--ink);color:var(--paper);padding:12px 20px;border-radius:999px;font-weight:800;z-index:300;transition:transform .35s cubic-bezier(.2,.9,.3,1.3)}
+.toast.show{visibility:visible;transform:translateX(-50%) translateY(0)}
+.unlock-badge{display:inline-flex;align-items:center;gap:6px;background:#e2f1d8;color:#2e6b34;font-weight:800;font-size:13px;padding:4px 10px;border-radius:999px;border:1.5px solid #9cc48a}
+/* teacher */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:2.5px solid var(--ink);margin-bottom:22px}
+.tabs button{border:2.5px solid var(--ink);border-bottom:none;background:var(--paper2);padding:9px 15px;border-radius:14px 14px 0 0;font-weight:800;cursor:pointer;font-size:14.5px;margin-bottom:-2.5px;text-align:center}
+.tabs button.on{background:#fffffa;position:relative}
+.tabs button.on::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:4px;background:#fffffa}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.classtabs{display:flex;gap:8px;flex-wrap:wrap}
+.classtabs button{border:2.5px solid var(--ink);border-radius:14px;padding:8px 16px;font-weight:700;cursor:pointer;background:#fff;font-family:var(--f-title);font-size:18px}
+.classtabs button.on{background:var(--cls,var(--leaf));color:#fff}
+.slist{display:grid;gap:8px}
+.srow{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:8px 10px}
+.srow .n{width:30px;height:30px;border-radius:50%;background:var(--paper2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex-shrink:0}
+.srow input{border:none;background:transparent;font:inherit;font-weight:700;flex:1;min-width:0;padding:4px}
+.srow input:focus{outline:2px dashed var(--sun)}
+.iconbtn{border:none;background:transparent;cursor:pointer;font-size:18px;padding:4px 8px;border-radius:8px}
+.iconbtn:hover{background:var(--paper2)}
+.empty{text-align:center;padding:40px 20px;color:var(--ink2);border:2.5px dashed var(--line);border-radius:var(--r)}
+.empty .big{font-size:46px}
+table.eval{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:14px}
+table.eval th{font-size:12px;text-transform:uppercase;letter-spacing:.3px;text-align:center;padding:4px 6px;color:var(--ink2);vertical-align:bottom}
+table.eval th:first-child{text-align:left}
+table.eval td{background:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:8px 6px;text-align:center}
+table.eval td:first-child{border-left:2px solid var(--ink);border-radius:14px 0 0 14px;text-align:left;font-weight:800;padding-left:12px;min-width:150px}
+table.eval td:last-child{border-right:2px solid var(--ink);border-radius:0 14px 14px 0}
+.lvls{display:inline-flex;gap:3px}
+.lvls button{width:32px;height:32px;border-radius:9px;border:2px solid var(--ink);background:#fff;font-weight:900;cursor:pointer;font-size:14px;transition:.12s}
+.lvls button:hover{transform:translateY(-2px)}
+.lvls button.on.l1{background:#f4a493}.lvls button.on.l2{background:#f6d27f}.lvls button.on.l3{background:#a9d68b}.lvls button.on.l4{background:#9cc3ec}
+.grade{display:inline-flex;flex-direction:column;align-items:center;min-width:62px}
+.grade b{font-family:var(--f-title);font-size:22px;line-height:1}
+.qual{font-size:11px;font-weight:900;padding:2px 7px;border-radius:6px;margin-top:3px;letter-spacing:.4px}
+.q-IN{background:#fde0da;color:#a52e1b}.q-SU{background:#fdf0d2;color:#8a6110}.q-BI{background:#e6f2d9;color:#3f6f2c}.q-NT{background:#d8eef0;color:#176a6a}.q-SB{background:#dfe8f8;color:#2f4f8c}
+.obs{width:100%;min-width:140px;border:1.5px dashed var(--line);border-radius:8px;padding:6px;font:inherit;font-size:13px;background:transparent;resize:vertical}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-bottom:22px}
+.stat{border:2.5px solid var(--ink);border-radius:var(--r);padding:16px 18px;background:#fff}
+.stat .k{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:var(--ink2)}
+.stat .v{font-family:var(--f-title);font-weight:700;font-size:42px;line-height:1.05}
+.stat .sv{display:flex;gap:14px;margin-top:6px;font-weight:800;font-size:14px}
+.stat .bar{height:10px;border-radius:6px;background:var(--paper2);margin-top:10px;overflow:hidden;border:1.5px solid var(--ink)}
+.stat .bar i{display:block;height:100%;background:var(--cls,var(--leaf));border-radius:4px}
+.stat .dist{display:flex;height:16px;border-radius:6px;overflow:hidden;margin-top:10px;border:1.5px solid var(--ink)}
+.stat .dist i{display:block;height:100%}
+table.sum{border-collapse:collapse;font-size:13.5px;min-width:100%;background:#fff}
+table.sum th,table.sum td{border:1.5px solid var(--line);padding:7px 8px;text-align:center;white-space:nowrap}
+table.sum thead th{background:var(--ink);color:var(--paper);font-size:12px;position:sticky;top:0}
+table.sum thead th.n{background:var(--nat)} table.sum thead th.s{background:var(--soc)}
+table.sum td.nm{text-align:left;font-weight:800;position:sticky;left:0;background:#fff;z-index:1}
+table.sum tr.cls td{background:var(--paper2);font-weight:900;text-align:left;font-family:var(--f-title);font-size:16px}
+table.sum tr.avg td{font-weight:900;background:#f8f6e3}
+.heat{border-radius:6px;padding:3px 6px;font-weight:800;display:inline-block;min-width:40px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;font-weight:700;color:var(--ink2);margin:8px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;border:1px solid var(--ink)}
+.cmpbars{display:grid;gap:12px}
+.cmpbars .row{display:grid;grid-template-columns:170px 1fr;gap:12px;align-items:center}
+@media(max-width:600px){.cmpbars .row{grid-template-columns:1fr}}
+.cmpbars .lbl{font-weight:800;font-size:14px}
+.cmpbars .b{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;margin:2px 0}
+.cmpbars .b span.t{width:34px}
+.cmpbars .track{flex:1;height:16px;background:var(--paper2);border-radius:6px;overflow:hidden;border:1.5px solid var(--ink)}
+.cmpbars .track i{display:block;height:100%;border-radius:4px}
+.small{font-size:13px;color:var(--ink2)}
+.tipsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.tip{border:2px solid var(--ink);border-radius:var(--r);padding:16px;background:#fff}
+.tip .e{font-size:30px}
+.tip b{display:block;font-family:var(--f-title);font-size:19px;font-weight:600;margin:6px 0 4px}
+.tip p{margin:0;font-size:14.5px;color:var(--ink2)}
+footer{border-top:2px dashed var(--line);padding:26px 0 40px;color:var(--ink2);font-size:14px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+/* SLIDESHOW */
+#show{position:fixed;inset:0;z-index:200;background:#15201b;display:none;flex-direction:column;align-items:center;justify-content:center;padding:14px}
+#show.open{display:flex}
+.stage{width:min(96vw, calc((100vh - 90px) * 16 / 9));aspect-ratio:16/9;background:var(--sbg,#fffffa);border-radius:22px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4% 6%;container-type:inline-size}
+.stage::before{content:"";position:absolute;width:42%;aspect-ratio:1;border-radius:50%;background:var(--sc,#7cb342);opacity:.16;left:-12%;top:-22%}
+.stage::after{content:"";position:absolute;width:30%;aspect-ratio:1;border-radius:50%;background:var(--sc,#7cb342);opacity:.12;right:-8%;bottom:-16%}
+.stage > *{position:relative;z-index:1}
+.s-emo{font-size:15cqw;line-height:1.05}
+.s-emo.sm{font-size:9cqw}
+.s-kick{font-family:var(--f-hand);font-size:3.4cqw;color:var(--sc);margin-bottom:.6cqw}
+.s-title{font-family:var(--f-title);font-weight:700;font-size:6.2cqw;line-height:1.05;margin:.4cqw 0;color:#22312a}
+.s-txt{font-size:3.5cqw;font-weight:700;line-height:1.3;max-width:88%;color:#22312a}
+.s-es{font-size:2.1cqw;font-style:italic;font-weight:600;color:#7f8a7c;margin-top:1cqw;max-width:88%}
+.s-badge{display:inline-block;font-weight:800;font-size:1.8cqw;border:.25cqw solid #22312a;border-radius:99px;padding:.4cqw 1.6cqw;margin-top:1.4cqw;background:#fff}
+.s-voc{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4cqw;width:100%;margin-top:1.4cqw}
+.s-voc div{background:#fff;border:.3cqw solid #22312a;border-radius:1.6cqw;padding:1cqw}
+.s-voc .e{font-size:5cqw;display:block}
+.s-voc b{font-size:2.3cqw;display:block}
+.s-voc i{font-size:1.6cqw;color:#7f8a7c}
+.s-tf{display:flex;gap:3cqw;margin-top:2.4cqw}
+.s-tf button{font-size:3cqw;font-weight:900;border:.4cqw solid #22312a;border-radius:2cqw;padding:1cqw 3cqw;cursor:pointer;background:#fff;font-family:var(--f-title)}
+.s-tf button.ok{background:#bfe3a5}.s-tf button.ko{background:#f6b3a6}
+.s-ans{font-size:5cqw;min-height:6cqw;margin-top:1cqw}
+.s-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4cqw;width:100%;margin-top:2cqw}
+.s-grid div{background:#fff;border:.3cqw solid #22312a;border-radius:1.6cqw;padding:1.2cqw;font-weight:800;font-size:1.9cqw}
+.s-grid div span{font-size:5cqw;display:block}
+.show-bar{display:flex;gap:10px;align-items:center;margin-top:12px;color:#fff;flex-wrap:wrap;justify-content:center}
+.show-bar button{background:#fff;border:none;border-radius:12px;padding:9px 14px;font-weight:900;cursor:pointer;font-size:15px}
+.show-bar .dots{display:flex;gap:5px}
+.show-bar .dots i{width:9px;height:9px;border-radius:50%;background:#55625a;display:block}
+.show-bar .dots i.on{background:#fff;transform:scale(1.3)}
+.noes .s-es{display:none}
+/* PRINT */
+#print-area{display:none}
+@media print{
+  @page{size:A4;margin:10mm}
+  body{background:#fff !important;font-size:11pt}
+  body > *:not(#print-area){display:none !important}
+  #print-area{display:block !important}
+  .sheet{page-break-after:always;break-after:page}
+  .sheet:last-child{page-break-after:auto;break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.sheet{font-family:var(--f-body);color:#222;width:100%}
+.sh-head{display:flex;justify-content:space-between;align-items:center;border-bottom:2.5px solid #222;padding-bottom:5px;margin-bottom:6px}
+.sh-head .lg{font-family:var(--f-title);font-weight:700;font-size:19pt;line-height:1}
+.sh-head .lg span{color:var(--leaf)}
+.sh-head .nb{font-family:var(--f-title);font-weight:700;font-size:13pt;border:2px solid #222;border-radius:12px;padding:3px 10px}
+.sh-id{display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:12px;font-weight:700;font-size:10.5pt;margin:5px 0 7px}
+.sh-id div{border-bottom:1.5px dotted #222;padding-bottom:3px}
+.sh-id i,.sh-sm{font-weight:400;color:#777;font-style:italic;font-size:8.5pt}
+.sh-title{font-family:var(--f-title);font-weight:700;font-size:21pt;margin:0;line-height:1.05;display:flex;align-items:center;gap:10px}
+.sh-title .ic{font-size:26pt}
+.sh-es{font-size:8pt;color:#666;font-style:italic;display:block;line-height:1.2;font-weight:600}
+.sh-ret{border:2px solid #222;border-radius:12px;padding:6px 10px;margin:7px 0;background:#fff7d6;font-size:11pt;font-weight:700}
+.sh-act{border:2px solid #222;border-radius:14px;padding:8px 10px;margin:8px 0}
+.sh-act h5{margin:0 0 6px;font-size:12pt;display:flex;gap:8px;align-items:flex-start}
+.sh-act h5 .n{background:#222;color:#fff;border-radius:50%;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:10pt;flex-shrink:0}
+.relie{display:grid;grid-template-columns:1fr 60px 1fr;row-gap:6px;align-items:center}
+.relie .l,.relie .r{display:flex;align-items:center;gap:8px;font-size:12pt;font-weight:700}
+.relie .l{justify-content:flex-end;font-size:24pt}
+.relie .dot{width:11px;height:11px;border-radius:50%;background:#222;display:inline-block}
+.ent{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.ent div{border:1.5px solid #222;border-radius:10px;text-align:center;padding:5px 3px;font-size:9.5pt;font-weight:700}
+.ent div span{font-size:28pt;display:block;line-height:1.15}
+table.cl{width:100%;border-collapse:collapse;font-size:10.5pt}
+table.cl th,table.cl td{border:1.5px solid #222;padding:4px 6px;text-align:center}
+table.cl td.it{text-align:left;font-weight:700}
+table.cl td.it span{font-size:18pt;vertical-align:middle;margin-right:6px}
+table.cl .bx{display:inline-block;width:18px;height:18px;border:2px solid #222;border-radius:4px}
+.ord{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.ord div{border:2px solid #222;border-radius:12px;text-align:center;padding:6px;font-weight:700;font-size:10pt;position:relative}
+.ord div span{font-size:32pt;display:block}
+.ord div em{position:absolute;top:-10px;left:-8px;width:26px;height:26px;border-radius:50%;border:2px solid #222;background:#fff}
+.drawbox{border:2px dashed #222;border-radius:12px;position:relative}
+.drawbox small{position:absolute;top:4px;left:8px;color:#999;font-size:8.5pt}
+.lines div{border-bottom:1.5px dotted #222;height:26px;font-size:10.5pt;font-weight:700;display:flex;align-items:flex-end;padding-bottom:2px}
+.checks{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:10.5pt;font-weight:700;margin-top:6px}
+.checks span::before{content:"";display:inline-block;width:14px;height:14px;border:2px solid #222;border-radius:3px;margin-right:5px;vertical-align:-2px}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cases div{border:2px solid #222;border-radius:12px;padding:6px 8px;min-height:72px;font-weight:800;font-size:11pt}
+.cases div > span:first-child{font-size:18pt;margin-right:5px}
+.signs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.signs .c{width:118px;height:118px;border-radius:50%;border:7px solid #d33;margin:0 auto 6px}
+.vf{display:grid;gap:5px}
+.vf div{display:flex;align-items:center;gap:10px;font-size:10.5pt;font-weight:700;border-bottom:1px dotted #bbb;padding:3px 0}
+.vf div .s{flex:1}
+.vf .o{display:flex;gap:10px;font-size:9pt;white-space:nowrap}
+.vf .o span::before{content:"";display:inline-block;width:14px;height:14px;border:2px solid #222;border-radius:50%;margin-right:4px;vertical-align:-3px}
+.sh-auto{display:flex;gap:18px;align-items:center;border:2px dashed #222;border-radius:12px;padding:5px 12px;font-size:10pt;margin-top:8px}
+.sh-auto .f{display:flex;gap:14px}
+.sh-auto .f div{text-align:center;font-size:8pt;font-weight:700}
+.sh-auto .f div span{font-size:22pt;display:block;line-height:1.1}
+table.prub{width:100%;border-collapse:collapse;font-size:9.5pt;margin-top:8px}
+table.prub th,table.prub td{border:1.5px solid #222;padding:6px;vertical-align:top}
+table.prub thead th{background:#eee}
+table.prub td.cr{font-weight:800;width:18%}
+table.prub td.sc{width:8%;text-align:center}
+.prub-foot{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px;font-size:10pt}
+.prub-foot div{border:2px solid #222;border-radius:10px;padding:8px;min-height:64px}
+.p-sum table{width:100%;border-collapse:collapse;font-size:8.5pt}
+.p-sum th,.p-sum td{border:1px solid #444;padding:3px 4px;text-align:center}
+.p-sum td.nm{text-align:left;font-weight:700}
+.sci{display:flex;gap:14px;align-items:center}
+.sci .av{width:90px;height:90px;border-radius:50%;border:3px solid #222;display:flex;align-items:center;justify-content:center;font-size:42pt;flex-shrink:0}
+:root{--leaf:#2563c9;--green:#e8553d}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.fcard{display:flex;gap:12px;align-items:center;border:2px solid var(--ink);border-radius:16px;padding:10px 12px;background:#fff}
+.fcard.fie{background:#fff3ef;border-style:dashed}
+.fcard .fn{width:40px;height:40px;border-radius:12px;color:#fff;font-family:var(--f-title);font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ipa{text-transform:none !important;font-family:'Nunito',sans-serif}
+table.hor td.frm{background:#ffe1cc;border:2px solid #ef7d22}
+table.hor td.oth{color:#aaa;font-weight:600;background:#f3f3ee;border:1px solid #e3e3dc}
+.numin{width:64px;padding:6px;border:2px solid var(--ink);border-radius:10px;font:inherit;font-weight:800;text-align:center}
+.stepper{display:inline-flex;align-items:center;gap:6px}.stepper button{width:28px;height:28px;border-radius:8px;border:2px solid var(--ink);background:#fff;font-weight:900;cursor:pointer}
+.stage{text-transform:uppercase}
+/* ---- print sheets ---- */
+.sheet.up{text-transform:uppercase;font-family:'Andika','Nunito',sans-serif}
+.sheet.up .sh-es,.sheet.up i,.sheet.up .sh-sm{text-transform:uppercase}
+.sh-head .lg{font-family:var(--f-title);font-weight:700;font-size:18pt;text-transform:none}
+.sh-head .lg span{color:#2563c9}
+.sh-head .nb{font-family:var(--f-title);font-weight:700;font-size:12pt;border:2px solid #222;border-radius:12px;padding:3px 10px}
+.sh-head .nb.big{font-size:20pt;background:#222;color:#fff;padding:2px 16px}
+.sh-id4{display:grid;grid-template-columns:2.4fr 1.2fr 1fr 1.1fr;gap:10px;font-weight:700;font-size:10pt;margin:6px 0 8px;border:2px solid #222;border-radius:12px;padding:10px 10px 8px}
+.sh-id4 div{border-bottom:1.5px dotted #222;padding-bottom:12px}
+.sh-id4 i{font-weight:400;color:#777;font-size:8pt}
+.sheet .sh-title{font-family:'Andika','Nunito',sans-serif;font-size:19pt;font-weight:700;margin:4px 0;display:block;line-height:1.1}
+.sheet .sh-title .sh-es{font-size:9pt}
+.fie-t{font-weight:700;font-size:11.5pt;margin:2px 0 4px}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 8px}
+.steps3 div{border:2.5px solid #222;border-radius:14px;padding:6px 8px;text-align:center;font-weight:700;font-size:13pt;background:#f4f7ff}
+.steps3 b{display:inline-flex;width:26px;height:26px;border-radius:50%;background:#222;color:#fff;align-items:center;justify-content:center;margin-right:4px;font-size:12pt}
+.sheet.up .sh-act{border:2px solid #222;border-radius:14px;padding:8px 10px;margin:7px 0}
+.sheet.up .sh-act h5{margin:0 0 8px;font-size:12pt;display:flex;gap:8px;align-items:flex-start;line-height:1.25}
+.sheet.up .sh-act h5 .n{background:#222;color:#fff;border-radius:50%;min-width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-size:12pt}
+.sh-act h5 .ico{font-size:12pt;white-space:nowrap}
+.sh-act h5 .pts{font-size:10.5pt;border:1.5px solid #222;border-radius:8px;padding:1px 6px;white-space:nowrap}
+.sheet.up .relie{display:grid;grid-template-columns:1fr 70px 1fr;row-gap:12px;align-items:center}
+.sheet.up .relie .l{justify-content:flex-end;font-size:28pt;display:flex;align-items:center;gap:8px}
+.sheet.up .relie .r{display:flex;align-items:center;gap:8px;font-size:13pt;font-weight:700}
+.sheet.up .relie.txt .l,.sheet.up .relie.txt .r{font-size:11pt;font-weight:700}
+.sheet.up .relie.num .l{font-size:22pt;font-weight:700}
+.sheet.up .relie .dot{width:12px;height:12px;border-radius:50%;background:#222;display:inline-block;flex-shrink:0}
+.bank{border:2px dashed #222;border-radius:10px;padding:5px 10px;font-weight:700;font-size:12pt;text-align:center;margin-bottom:8px;letter-spacing:.5px}
+.ecris{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}
+.ecris div{display:flex;align-items:center;gap:10px}
+.ecris .e{font-size:30pt}
+.lbox{display:inline-flex;gap:3px}.lbox i{width:24px;height:30px;border:1.8px solid #222;border-radius:4px;display:inline-block}.lbox i.gap{border:none;width:10px;font-style:normal;text-align:center}
+.qlist{display:grid;gap:9px}.qlist>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12pt;border-bottom:1px dotted #bbb;padding-bottom:6px}
+.qlist .e{font-size:20pt}
+.opt{border:2px solid #222;border-radius:999px;padding:2px 10px;font-weight:700;font-size:11pt}
+u.blank{display:inline-block;width:70px;border-bottom:2px solid #222;text-decoration:none;margin:0 3px}u.blank.wide{width:120px}
+.sheet.up table.cl{width:100%;border-collapse:collapse;font-size:12pt}
+.sheet.up table.cl th,.sheet.up table.cl td{border:1.8px solid #222;padding:5px 6px;text-align:center}
+.sheet.up table.cl td.it{text-align:left;font-weight:700}.sheet.up table.cl td.it span{font-size:20pt;vertical-align:middle;margin-right:8px}
+.sheet.up table.cl .bx{display:inline-block;width:20px;height:20px;border:2px solid #222;border-radius:4px}
+.texte{border:2px solid #222;border-radius:12px;padding:8px 12px;font-size:13pt;line-height:1.55;background:#fffbe8;margin-bottom:8px;font-weight:700}
+.sheet.up .vf div{display:flex;align-items:center;gap:10px;font-size:12pt;font-weight:700;border-bottom:1px dotted #bbb;padding:5px 0}
+.sheet.up .vf .s{flex:1}.sheet.up .vf .o{display:flex;gap:12px;font-size:11pt;white-space:nowrap}
+.sheet.up .vf .o span::before{content:"";display:inline-block;width:16px;height:16px;border:2px solid #222;border-radius:50%;margin-right:4px;vertical-align:-3px}
+table.soupe{border-collapse:collapse}table.soupe td{width:38px;height:38px;border:1.5px solid #222;text-align:center;font-size:16pt;font-weight:700}
+.sheet.up .lines div{border-bottom:1.5px dotted #222;height:34px;font-size:12pt;font-weight:700;display:flex;align-items:flex-end;padding-bottom:3px}
+.sheet.up .checks{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12pt;font-weight:700;margin-top:8px}
+.sheet.up .checks span::before{content:"";display:inline-block;width:16px;height:16px;border:2px solid #222;border-radius:3px;margin-right:6px;vertical-align:-3px}
+.sheet.up .drawbox{border:2px dashed #222;border-radius:12px;position:relative}
+.sheet.up .cases{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sheet.up .cases>div{border:2px solid #222;border-radius:12px;padding:6px 8px;font-weight:700;font-size:12pt}
+.sheet.up .cases>div>span:first-child{font-size:18pt;margin-right:6px}
+.msvg{width:100%;max-height:78mm;display:block;margin:0 auto 6px}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2.5px solid #222;border-radius:12px;overflow:hidden;margin-bottom:8px}
+.plan div{border:1.5px solid #222;padding:6px;text-align:center;font-size:10.5pt;font-weight:700;min-height:68px}
+.plan div span{display:block;font-size:24pt}.plan .rue{background:#e8e8e8}.plan .home{background:#fff3c4}
+.tourne{text-align:right;font-weight:700;font-size:12pt;margin-top:6px}
+.fie-end{display:flex;gap:12px;align-items:stretch;margin-top:8px}.fie-end .sh-auto{flex:1;margin:0}
+.fie-end .note{border:3px solid #222;border-radius:14px;padding:8px 16px;text-align:center;font-weight:700;font-size:12pt}.fie-end .note b{font-size:18pt}
+.sheet.up .sh-auto{display:flex;gap:18px;align-items:center;border:2px dashed #222;border-radius:12px;padding:6px 12px;font-size:10.5pt;margin-top:8px}
+.sheet.corr{font-family:'Nunito',sans-serif;font-size:10pt}.sheet.corr h3{font-family:var(--f-title);margin:10px 0 4px}.sheet.corr li{margin:3px 0}
+
+.fie.compact .sh-act{padding:5px 8px;margin:5px 0}.fie.compact .sh-act h5{margin-bottom:5px}
+.fie.compact table.cl th,.fie.compact table.cl td{padding:2px 5px}.fie.compact table.cl td.it span{font-size:15pt}
+.fie.compact .relie{row-gap:5px}.fie.compact .relie .l{font-size:21pt}.fie.compact .msvg{max-height:58mm}
+.fie.compact .qlist{gap:4px}.fie.compact .qlist>div{padding-bottom:3px}.fie.compact .qlist .e{font-size:16pt}
+.fie.compact .lines div{height:28px}.fie.compact .ecris{gap:6px 14px}.fie.compact .ecris .e{font-size:22pt}.fie.compact .lbox i{height:24px;width:20px}
+.fie.compact .texte{font-size:11.5pt;line-height:1.4;padding:5px 10px;margin-bottom:5px}.fie.compact .vf div{padding:2px 0}
+.fie.compact .plan div{min-height:48px;padding:3px}.fie.compact .plan div span{font-size:17pt}.fie.compact .drawbox{max-height:44mm}
+.fie.compact .sh-id4 div{padding-bottom:8px}.fie.compact .steps3 div{padding:4px 6px;font-size:12pt}
+.fie.compact2 .msvg{max-height:48mm}.fie.compact2 .drawbox{max-height:36mm}.fie.compact2 .relie .l{font-size:18pt}.fie.compact2 .opt{padding:1px 7px}
+.sheet.corr{font-size:9pt}
+.sheet .sh-act{break-inside:avoid;page-break-inside:avoid}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#/accueil" aria-label="Mathilde Français – accueil">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 14h48a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H28l-12 10v-10H8a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z" fill="#fff" stroke="#22312a" stroke-width="4"/><rect x="10" y="20" width="14" height="22" fill="#2563c9"/><rect x="40" y="20" width="14" height="22" fill="#e8553d"/></svg>
+      <div><b>Mathilde <span>Français</span></b><small>Français · 2º Primaria</small></div>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu">☰ Menu</button>
+    <nav class="main" id="nav">
+      <a href="#/accueil" data-r="accueil">Accueil<span class="nes">Inicio</span></a>
+      <a href="#/unites" data-r="unites">Les unités<span class="nes">Las unidades</span></a>
+      <a href="#/calendrier" data-r="calendrier">Calendrier<span class="nes">Calendario</span></a>
+      <a href="#/horaire" data-r="horaire">Horaire<span class="nes">Horario</span></a>
+      <a href="#/curriculum" data-r="curriculum">Curriculum<span class="nes">Currículo BOA</span></a>
+      <a href="#/prof" data-r="prof" class="prof">🔒 Espace Mathilde<span class="nes">Área privada</span></a>
+    </nav>
+  </div>
+</header>
+<main id="app"></main>
+<footer>
+  <div class="wrap">
+    <div><b style="font-family:var(--f-title);font-size:21px;color:var(--ink)">Mathilde <span style="color:var(--leaf)">Français</span></b><br>Langue étrangère : français · 2º de Primaria · Section bilingue<span class="es">Lengua Extranjera: Francés · 2.º de Educación Primaria · Sección bilingüe</span></div>
+    <div>Méthode : <i>Passe-passe</i> · unités 4, 5 et 6<br>Orden ECD/1112/2022 (BOA) mod. Orden ECD/866/2024 · Curso 2026-2027</div>
+  </div>
+</footer>
+
+<div class="modal" id="pwModal" role="dialog" aria-modal="true" aria-labelledby="pwTitle">
+  <div class="box" id="pwBox">
+    <div style="font-size:42px">🇫🇷🔐</div>
+    <h3 id="pwTitle">Espace de Mathilde<span class="es" style="font-size:.5em">Área privada de Mathilde</span></h3>
+    <p class="small" id="pwMsg">Entre le mot de passe pour continuer.</p>
+    <p class="es" style="margin:-6px 0 10px">Introduce la contraseña para continuar.</p>
+    <input type="password" class="field" id="pwInput" placeholder="Mot de passe / Contraseña" autocomplete="current-password">
+    <div class="err" id="pwErr"></div>
+    <div style="display:flex;gap:10px;justify-content:flex-end">
+      <button class="btn ghost sm" id="pwCancel">Annuler</button>
+      <button class="btn green sm" id="pwOk">Entrer ✨</button>
+    </div>
+  </div>
+</div>
+
+<div id="show" aria-modal="true" role="dialog">
+  <div class="stage" id="stage"></div>
+  <div class="show-bar">
+    <button id="sPrev" aria-label="Précédent">◀</button>
+    <div class="dots" id="sDots"></div>
+    <button id="sNext" aria-label="Suivant">▶</button>
+    <button id="sEs" title="Afficher / masquer l’espagnol">ES on/off</button>
+    <button id="sFull" title="Plein écran">⛶</button>
+    <button id="sClose" title="Fermer">✕</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div id="print-area"></div>
+
+<script>
+"use strict";
+
+/* =========================================================
+   MATHILDE FRANÇAIS — Français 2º Primaria · méthode Passe-passe
+   Unité 4 → 1er trimestre · Unité 5 → 2e · Unité 6 → 3e
+   ========================================================= */
+const CLASSES=[{id:"2A",nom:"2º A",col:"#e8553d"},{id:"2B",nom:"2º B",col:"#2f7fc1"},{id:"2C",nom:"2º C",col:"#7b5ea7"}];
+const LEVELS=[{n:1,nom:"À commencer",es:"Iniciado"},{n:2,nom:"En cours",es:"En proceso"},{n:3,nom:"Acquis",es:"Adquirido"},{n:4,nom:"Expert·e",es:"Avanzado"}];
+const TRI=[{n:1,fr:"1er trimestre",es:"1.er trimestre",c:"#ef7d22"},{n:2,fr:"2e trimestre",es:"2.º trimestre",c:"#1e88d0"},{n:3,fr:"3e trimestre",es:"3.er trimestre",c:"#d81b60"}];
+const HORAIRE={
+  jours:["Lundi","Mardi","Mercredi","Jeudi","Vendredi"], joursEs:["Lunes","Martes","Miércoles","Jueves","Viernes"],
+  rows:[
+    ["9h-10h",[["fr0","Français 1º EI B"],["nl","No lectiva"],["oth","C. Nat 1º A"],["nl","No lectiva"],["oth","Plástica 3º C"]]],
+    ["10h-10h45",[["fr","Français 2º A"],["fr","Français 2º A"],["fr0","Français 2 EI A"],["fr","Français 2º A"],["fr","Français 2º C"]]],
+    ["10h45-11h30",[["fr","Français 2º C"],["fr","Français 2º B"],["fr","Français 2º B"],["fr","Français 2º C"],["fr","Français 2º B"]]],
+    ["11h30-12h","REC"],
+    ["12h-13h",[["oth","C. Nat 1º C"],["oth","C. Soc 1º C"],["oth","Plástica 3º A"],["oth","C. Nat 1º B"],["oth","C. Soc 1º A"]]],
+    ["13h-14h",[["oth","C. Nat 1º A"],["oth","Plástica 3º B"],["oth","C. Nat 1º B"],["oth","C. Nat 1º C"],["oth","C. Soc 1º B"]]]
+  ]
+};
+const CE={
+ "CE.LE.1":{t:"Comprensión",d:"Comprender el sentido general e información específica y predecible de textos breves y sencillos, orales, escritos y multimodales, sobre temas cotidianos y de relevancia personal."},
+ "CE.LE.2":{t:"Producción",d:"Producir textos sencillos de manera comprensible y estructurada, mediante el empleo de estrategias como la planificación o la compensación, para expresar mensajes breves relacionados con necesidades inmediatas."},
+ "CE.LE.3":{t:"Interacción",d:"Interactuar con otras personas usando expresiones cotidianas, recurriendo a estrategias de cooperación y empleando recursos analógicos y digitales, para responder a necesidades inmediatas de su interés."},
+ "CE.LE.4":{t:"Mediación",d:"Mediar en situaciones predecibles, usando estrategias y conocimientos para procesar y transmitir información básica y sencilla, con el fin de facilitar la comunicación."},
+ "CE.LE.5":{t:"Plurilingüismo",d:"Reconocer y usar los repertorios lingüísticos personales entre distintas lenguas, reflexionando sobre su funcionamiento e identificando las estrategias y conocimientos propios."},
+ "CE.LE.6":{t:"Interculturalidad",d:"Apreciar y respetar la diversidad lingüística, cultural y artística a partir de la lengua extranjera, identificando y valorando las diferencias y semejanzas entre lenguas y culturas."}
+};
+
+/* Rubrique commune (4 compétences) */
+const RUB=[
+ {k:"eco",c:"J’écoute",ce:"Escucho",d:["Ne comprend pas encore les consignes et les mots de l’unité.","Comprend quelques mots avec des gestes et des images.","Comprend les consignes, les chansons et les dialogues de l’unité.","Comprend tout et réagit vite, sans aide."]},
+ {k:"par",c:"Je parle",ce:"Hablo",d:["Ne répond pas encore en français.","Répond avec un mot ou avec aide.","Utilise les phrases de communication de l’unité.","Parle avec assurance et invente ses propres phrases."]},
+ {k:"lis",c:"Je lis",ce:"Leo",d:["Ne reconnaît pas encore les mots écrits.","Reconnaît quelques mots avec l’image.","Lit et comprend les mots et les phrases courtes de l’unité.","Lit seul·e un petit texte et le comprend."]},
+ {k:"ecr",c:"J’écris",ce:"Escribo",d:["Ne copie pas encore les mots.","Copie les mots avec aide.","Écrit les mots de l’unité correctement.","Écrit de petites phrases seul·e."]}
+];
+
+const UNITS=[
+{id:"u4",n:4,tri:1,col:"#ef7d22",bg:"#fde6d2",ico:"🏠",t:"Chez Pablo avec Lilly",te:"En casa de Pablo con Lilly",
+ persos:"Pablo et Lilly",
+ com:[["Parler des pièces de la maison","Hablar de las habitaciones de la casa","C’EST LA CUISINE. / OÙ EST LA CHAMBRE ?"],
+      ["Accepter / Refuser une proposition","Aceptar / rechazar una propuesta","TU VIENS JOUER ? — OUI, D’ACCORD ! / NON, MERCI."],
+      ["Localiser un objet dans la maison","Localizar un objeto en la casa","LE BALLON EST EN HAUT, À GAUCHE."],
+      ["Donner / Comprendre un ordre","Dar / comprender una orden","RANGE TA CHAMBRE ! NE CRIE PAS !"]],
+ lex:["Les pièces de la maison","Les affaires de la maison","Les activités à la maison","Les meubles","Les actions"],
+ lexe:["Las habitaciones de la casa","Las cosas de la casa","Las actividades en casa","Los muebles","Las acciones"],
+ langue:["mes, tes, ses","en haut, en bas, à droite, à gauche","l’impératif positif et négatif"],
+ phon:"Les sons [ɛ̃], [ɑ̃] et [ɔ̃]",phonEx:[["[ɛ̃]","LAPIN, JARDIN, BAIN"],["[ɑ̃]","CHAMBRE, ENFANT, MAMAN"],["[ɔ̃]","MAISON, SALON, BALLON"]],
+ projet:"Le livre à surprises",chansons:["Chez moi, c’est super !","Où sont mes bonbons ?"],jeu:"",histoire:"Le fantôme du placard",
+ inter:["Viens chez moi !","Les jeux de société (cahier)"],interdis:"L’éducation civique : les dangers de la maison",poesie:"Il était un petit homme (comptine)",
+ voc:[["🍳","LA CUISINE","la cocina"],["🛌","LA CHAMBRE","el dormitorio"],["🛁","LA SALLE DE BAINS","el baño"],["📺","LE SALON","el salón"],["🛏️","LE LIT","la cama"],["🪑","LA CHAISE","la silla"],["🛋️","LE CANAPÉ","el sofá"],["💡","LA LAMPE","la lámpara"],["🪟","LA FENÊTRE","la ventana"],["🚪","LA PORTE","la puerta"],["🍬","LES BONBONS","los caramelos"],["🧹","RANGER","recoger"]],
+ quiz:[["LE LIT EST DANS LA CUISINE.","La cama está en la cocina.",false],["« RANGE TA CHAMBRE ! » EST UN ORDRE.","«¡Recoge tu cuarto!» es una orden.",true],["« NON, MERCI » VEUT DIRE QUE JE REFUSE.","«No, gracias» quiere decir que rechazo.",true]],
+ idees:[["Visite guidée : avec une maison en carton, les élèves cachent un objet et disent où il est.","Visita guiada: con una casa de cartón, el alumnado esconde un objeto y dice dónde está."],["Jeu « Jacques a dit » avec les ordres (« Jacques a dit : ferme la porte ! »).","Juego «Simón dice» con las órdenes («Simon dit : ferme la porte !»)."],["Les dangers de la maison : classer les images « danger / pas danger » (four, prise, couteau…).","Los peligros de la casa: clasificar imágenes «peligro / no peligro» (horno, enchufe, cuchillo…)."]],
+ astuces:[["Toujours associer le geste au mot (montrer en haut, en bas, à droite, à gauche).","Asociar siempre el gesto a la palabra (señalar arriba, abajo, derecha, izquierda)."],["Les chansons de l’unité au début de chaque séance : routine et vocabulaire en même temps.","Las canciones de la unidad al empezar cada sesión: rutina y vocabulario a la vez."]],
+ ce:["CE.LE.1","CE.LE.2","CE.LE.3","CE.LE.6"],
+ fiches:[
+  {type:"relie",t:"Les pièces de la maison",te:"Las habitaciones de la casa",c:"Relie chaque image à son nom.",cee:"Une cada imagen con su nombre.",items:[["🍳","LA CUISINE"],["🛌","LA CHAMBRE"],["🛁","LA SALLE DE BAINS"],["📺","LE SALON"],["🚽","LES TOILETTES"]]},
+  {type:"ecris",t:"Les meubles",te:"Los muebles",c:"Regarde l’image et écris le mot. Utilise les mots de la boîte.",cee:"Mira la imagen y escribe la palabra. Usa las palabras del recuadro.",items:[["🛏️","LIT"],["🪑","CHAISE"],["🛋️","CANAPÉ"],["💡","LAMPE"],["🪟","FENÊTRE"],["🚪","PORTE"]]},
+  {type:"maison",t:"Où est le ballon ?",te:"¿Dónde está la pelota?",c:"Regarde la maison. Entoure la bonne réponse.",cee:"Mira la casa. Rodea la respuesta correcta.",objs:[["⚽","LE BALLON","HG"],["🧸","LE NOUNOURS","BD"],["🍬","LES BONBONS","BG"],["📕","LE LIVRE","HD"]]},
+  {type:"entoure",t:"Mes, tes, ses",te:"Mis, tus, sus",c:"Entoure le bon mot.",cee:"Rodea la palabra correcta.",rows:[["🙋","___ BONBONS (À MOI)",["MES","TES","SES"],0],["👉","___ LIVRES (À TOI)",["MES","TES","SES"],1],["👦","___ BALLONS (À PABLO)",["MES","TES","SES"],2],["🙋","___ CRAYONS (À MOI)",["MES","TES","SES"],0],["👧","___ POUPÉES (À LILLY)",["MES","TES","SES"],2]]},
+  {type:"classe",t:"Oui ou non ?",te:"¿Sí o no?",c:"J’accepte ou je refuse ? Coche la bonne case.",cee:"¿Acepto o rechazo? Marca la casilla correcta.",cols:[["✅","J’ACCEPTE","acepto"],["❌","JE REFUSE","rechazo"]],items:[["💬","OUI, D’ACCORD !",0],["💬","NON, MERCI.",1],["💬","SUPER, BONNE IDÉE !",0],["💬","NON, JE NE VEUX PAS.",1],["💬","OUI, JE VEUX BIEN !",0],["💬","NON, PAS AUJOURD’HUI.",1]]},
+  {type:"complete",t:"Les ordres (l’impératif)",te:"Las órdenes (el imperativo)",c:"Complète avec les mots de la boîte.",cee:"Completa con las palabras del recuadro.",bank:["RANGE","FERME","CRIE","OUVRE","TOUCHE"],lines:[["🧹","___ TA CHAMBRE !","RANGE"],["🚪","___ LA PORTE !","FERME"],["🪟","___ LA FENÊTRE !","OUVRE"],["🤫","NE ___ PAS !","CRIE"],["🔥","NE ___ PAS LE FOUR ! C’EST DANGEREUX !","TOUCHE"]]},
+  {type:"son",t:"J’entends [ɛ̃], [ɑ̃] ou [ɔ̃] ?",te:"¿Oigo [ɛ̃], [ɑ̃] u [ɔ̃]?",c:"Lis le mot à voix haute. Coche le son que tu entends.",cee:"Lee la palabra en voz alta. Marca el sonido que oyes.",sons:[["[ɛ̃]","IN / AIN"],["[ɑ̃]","AN / EN"],["[ɔ̃]","ON"]],items:[["🐇","LAPIN",0],["🏠","MAISON",1+1],["🛌","CHAMBRE",1],["🌻","JARDIN",0],["⚽","BALLON",2],["🧒","ENFANT",1],["🛁","BAIN",0],["📺","SALON",2]]},
+  {type:"vf",t:"Je lis : chez Pablo",te:"Leo: en casa de Pablo",c:"Lis le texte. Coche VRAI ou FAUX.",cee:"Lee el texto. Marca VERDADERO o FALSO.",texte:"JE M’APPELLE LILLY. JE SUIS CHEZ PABLO. LA MAISON DE PABLO EST GRANDE. IL Y A UNE CUISINE, UN SALON ET DEUX CHAMBRES. LA CHAMBRE DE PABLO EST EN HAUT. SES BONBONS SONT DANS LA CUISINE !",items:[["LA MAISON DE PABLO EST PETITE.",false],["IL Y A DEUX CHAMBRES.",true],["LA CHAMBRE DE PABLO EST EN HAUT.",true],["LES BONBONS SONT DANS LE SALON.",false]]},
+  {type:"soupe",t:"La soupe de mots de la maison",te:"Sopa de letras de la casa",c:"Trouve et colorie les mots cachés.",cee:"Encuentra y colorea las palabras escondidas.",words:["CUISINE","SALON","CHAMBRE","LIT","LAMPE","PORTE","CHAISE"]},
+  {type:"dessine",t:"Projet : le livre à surprises",te:"Proyecto: el libro sorpresa",c:"Dessine ta chambre et cache une surprise ! Écris où elle est.",cee:"Dibuja tu cuarto y esconde una sorpresa. Escribe dónde está.",lines:["C’EST MA ","LA SURPRISE EST "],checks:["EN HAUT","EN BAS","À DROITE","À GAUCHE"]}
+ ],
+ fie:[
+  {ex:[{f:0,pts:2},{f:1,pts:2,n:4},{f:4,pts:2,n:4},{f:7,pts:2},{type:"dessine",pts:2,c:"Dessine ta pièce préférée. Écris son nom.",cee:"Dibuja tu habitación favorita. Escribe su nombre.",lines:["C’EST "],h:52}]},
+  {ex:[{f:2,pts:2,n:3},{f:3,pts:2,n:4},{f:5,pts:2,n:4},{f:6,pts:2,n:5},{type:"vf",pts:2,c:"Lis le texte. Coche VRAI ou FAUX.",cee:"Lee el texto. Marca VERDADERO o FALSO.",texte:"PABLO DIT À LILLY : « VIENS DANS MA CHAMBRE ! » LILLY DIT : « OUI, D’ACCORD ! » LA CHAMBRE EST EN HAUT, À DROITE. IL Y A UN LIT ET UNE LAMPE. PABLO DIT : « NE TOUCHE PAS MES BONBONS ! »",items:[["LILLY ACCEPTE.",true],["LA CHAMBRE EST EN BAS.",false],["IL Y A UN LIT DANS LA CHAMBRE.",true],["PABLO DIT : « TOUCHE MES BONBONS ! »",false]]}]}
+ ]},
+
+{id:"u5",n:5,tri:2,col:"#1e88d0",bg:"#d8ebf8",ico:"🏙️",t:"En ville avec Manon et Juliette",te:"En la ciudad con Manon y Juliette",
+ persos:"Manon et Juliette",
+ com:[["Parler des commerces","Hablar de las tiendas","JE VAIS À LA BOULANGERIE."],
+      ["Demander et dire un prix","Preguntar y decir un precio","C’EST COMBIEN ? — C’EST 2 EUROS."],
+      ["Demander / Indiquer un chemin","Preguntar / indicar un camino","OÙ EST LE CINÉMA ? — VA TOUT DROIT, PUIS TOURNE À GAUCHE."],
+      ["Expliquer un refus","Explicar un rechazo","NON, JE NE PEUX PAS, JE DOIS FAIRE MES DEVOIRS."]],
+ lex:["Des magasins","Des aliments","Les nombres de 70 à 100","Des lieux de la ville"],
+ lexe:["Tiendas","Alimentos","Los números del 70 al 100","Lugares de la ciudad"],
+ langue:["Pourquoi ? Parce que…","devoir (je, tu, il / elle / on)","avec moi / avec toi / avec lui / avec elle"],
+ phon:"Les sons [f] et [v]",phonEx:[["[f]","FROMAGE, PHARMACIE, CAFÉ"],["[v]","VILLE, VÉLO, VOITURE"]],
+ projet:"La ville fantastique",chansons:["Tu vas où ?","Mais où est le cinéma ?"],jeu:"Tous en ville !",histoire:"",
+ inter:["Ma ville est géniale !","Regarde bien les panneaux ! (cahier)"],interdis:"L’espace : le plan d’une ville",poesie:"Sur le pont d’Avignon (comptine)",
+ voc:[["🥖","LA BOULANGERIE","la panadería"],["🧁","LA PÂTISSERIE","la pastelería"],["💊","LA PHARMACIE","la farmacia"],["📚","LA LIBRAIRIE","la librería"],["🛒","LE SUPERMARCHÉ","el supermercado"],["🥐","LE CROISSANT","el cruasán"],["🧀","LE FROMAGE","el queso"],["🥛","LE LAIT","la leche"],["🎬","LE CINÉMA","el cine"],["🏞️","LE PARC","el parque"],["🚉","LA GARE","la estación"],["💶","L’EURO","el euro"]],
+ quiz:[["ON ACHÈTE LE PAIN À LA PHARMACIE.","Compramos el pan en la farmacia.",false],["QUATRE-VINGTS, C’EST 80.","Quatre-vingts es 80.",true],["« TOURNE À GAUCHE » EST UN CHEMIN.","«Gira a la izquierda» indica un camino.",true]],
+ idees:[["Marché de la classe : stands avec de faux billets, on achète et on demande le prix.","Mercado de la clase: puestos con billetes de juguete, compramos y preguntamos el precio."],["Le robot de la ville : un élève guide un camarade les yeux fermés (« va tout droit, tourne à droite »).","El robot de la ciudad: un alumno guía a un compañero con los ojos cerrados («va tout droit, tourne à droite»)."],["Jeu du livre « Tous en ville ! » en petits groupes.","Juego del libro «Tous en ville !» en pequeños grupos."]],
+ astuces:[["Pour les nombres 70-100 : montrer le calcul (70 = 60 + 10, 80 = 4 × 20).","Para los números 70-100: mostrar la cuenta (70 = 60 + 10, 80 = 4 × 20)."],["Dessiner le plan de la ville au sol avec de la craie dans la cour.","Dibujar el plano de la ciudad en el suelo del patio con tiza."]],
+ ce:["CE.LE.1","CE.LE.2","CE.LE.3","CE.LE.4"],
+ fiches:[
+  {type:"relie",t:"Les magasins",te:"Las tiendas",c:"Relie chaque image à son magasin.",cee:"Une cada imagen con su tienda.",items:[["🥖","LA BOULANGERIE"],["🧁","LA PÂTISSERIE"],["💊","LA PHARMACIE"],["📚","LA LIBRAIRIE"],["🛒","LE SUPERMARCHÉ"]]},
+  {type:"classe",t:"Où j’achète ?",te:"¿Dónde lo compro?",c:"Où j’achète ? Coche le bon magasin.",cee:"¿Dónde lo compro? Marca la tienda correcta.",cols:[["🥖","BOULANGERIE","panadería"],["🛒","SUPERMARCHÉ","supermercado"],["📚","LIBRAIRIE","librería"]],items:[["🥖","LE PAIN",0],["🥐","LE CROISSANT",0],["🥛","LE LAIT",1],["🧀","LE FROMAGE",1],["📕","LE LIVRE",2],["🍎","LES POMMES",1]]},
+  {type:"relie",t:"Les nombres de 70 à 100",te:"Los números del 70 al 100",c:"Relie le nombre à son nom.",cee:"Une el número con su nombre.",items:[["70","SOIXANTE-DIX"],["75","SOIXANTE-QUINZE"],["80","QUATRE-VINGTS"],["90","QUATRE-VINGT-DIX"],["100","CENT"]],num:true},
+  {type:"complete",t:"C’est combien ?",te:"¿Cuánto cuesta?",c:"Complète le dialogue avec les mots de la boîte.",cee:"Completa el diálogo con las palabras del recuadro.",bank:["VOUDRAIS","COMBIEN","EUROS","MERCI"],lines:[["🧒","— BONJOUR ! JE ___ UN CROISSANT, S’IL VOUS PLAÎT.","VOUDRAIS"],["👩","— VOILÀ !",""],["🧒","— C’EST ___ ?","COMBIEN"],["👩","— C’EST 2 ___ .","EUROS"],["🧒","— ___ , AU REVOIR !","MERCI"]]},
+  {type:"plan",t:"Mais où est le cinéma ?",te:"Pero ¿dónde está el cine?",c:"Pars de la maison 🏠. Suis le chemin et écris où tu arrives.",cee:"Sal de la casa 🏠. Sigue el camino y escribe adónde llegas.",q:[["VA TOUT DROIT.","LE CINÉMA"],["TOURNE À GAUCHE.","LE PARC"],["TOURNE À DROITE.","L’HÔPITAL"],["VA TOUT DROIT, PUIS TOURNE À DROITE.","L’ÉCOLE"]]},
+  {type:"relie",t:"Pourquoi ? Parce que…",te:"¿Por qué? Porque…",c:"Relie la question à la bonne réponse.",cee:"Une la pregunta con la respuesta correcta.",items:[["POURQUOI TU VAS À LA BOULANGERIE ?","PARCE QUE JE VEUX DU PAIN."],["POURQUOI TU VAS AU PARC ?","PARCE QUE JE VEUX JOUER."],["POURQUOI TU VAS À LA LIBRAIRIE ?","PARCE QUE J’AIME LIRE."],["POURQUOI TU VAS À LA PHARMACIE ?","PARCE QUE J’AI MAL À LA TÊTE."]],txt:true},
+  {type:"entoure",t:"Le verbe devoir",te:"El verbo deber",c:"Entoure la bonne forme du verbe.",cee:"Rodea la forma correcta del verbo.",rows:[["🙋","JE ___ RANGER MA CHAMBRE.",["DOIS","DOIT"],0],["👉","TU ___ ÉCOUTER LA MAÎTRESSE.",["DOIS","DOIT"],0],["👦","IL ___ ALLER CHEZ LE DOCTEUR.",["DOIS","DOIT"],1],["👧","ELLE ___ ACHETER DU PAIN.",["DOIS","DOIT"],1],["👨‍👩‍👧","ON ___ TRAVERSER AU PASSAGE PIÉTON.",["DOIS","DOIT"],1]]},
+  {type:"entoure",t:"Avec moi, avec toi…",te:"Conmigo, contigo…",c:"Entoure le bon mot.",cee:"Rodea la palabra correcta.",rows:[["🙋","TU VIENS AU CINÉMA AVEC ___ ?",["MOI","TOI","LUI","ELLE"],0],["👉","JE VAIS AU PARC AVEC ___ .",["MOI","TOI","LUI","ELLE"],1],["👦","MANON JOUE AVEC ___ (PABLO).",["MOI","TOI","LUI","ELLE"],2],["👧","JE VAIS EN VILLE AVEC ___ (JULIETTE).",["MOI","TOI","LUI","ELLE"],3]]},
+  {type:"son",t:"J’entends [f] ou [v] ?",te:"¿Oigo [f] o [v]?",c:"Lis le mot à voix haute. Coche le son que tu entends.",cee:"Lee la palabra en voz alta. Marca el sonido que oyes.",sons:[["[f]","F / PH"],["[v]","V"]],items:[["🧀","FROMAGE",0],["🚲","VÉLO",1],["🪟","FENÊTRE",0],["🏙️","VILLE",1],["💊","PHARMACIE",0],["🚗","VOITURE",1],["☕","CAFÉ",0],["✈️","AVION",1]]},
+  {type:"dessine",t:"Projet : la ville fantastique",te:"Proyecto: la ciudad fantástica",c:"Invente ta ville fantastique ! Dessine 3 magasins et écris leurs noms.",cee:"¡Inventa tu ciudad fantástica! Dibuja 3 tiendas y escribe sus nombres.",lines:["MA VILLE S’APPELLE ","IL Y A "]}
+ ],
+ fie:[
+  {ex:[{f:0,pts:2},{f:1,pts:2,n:4},{f:2,pts:2,n:4},{f:3,pts:2},{type:"vf",pts:2,c:"Lis le texte. Coche VRAI ou FAUX.",cee:"Lee el texto. Marca VERDADERO o FALSO.",texte:"MANON ET JULIETTE SONT EN VILLE. ELLES VONT À LA BOULANGERIE. MANON ACHÈTE UN CROISSANT. C’EST 1 EURO. JULIETTE VEUT UN GÂTEAU : ELLE VA À LA PÂTISSERIE.",items:[["MANON ET JULIETTE SONT À LA CAMPAGNE.",false],["MANON ACHÈTE UN CROISSANT.",true],["LE CROISSANT, C’EST 1 EURO.",true],["JULIETTE VA À LA PHARMACIE.",false]]}]},
+  {ex:[{f:4,pts:2,n:3},{f:5,pts:2,n:3},{f:6,pts:2,n:4},{f:7,pts:2,n:4},{f:8,pts:2,n:6}]}
+ ]},
+
+{id:"u6",n:6,tri:3,col:"#d81b60",bg:"#fbdbe7",ico:"🐄",t:"Louis et Mehdi à la campagne",te:"Louis y Mehdi en el campo",
+ persos:"Louis et Mehdi",
+ com:[["Dire et demander ce qu’on peut faire","Decir y preguntar qué podemos hacer","À LA CAMPAGNE, ON PEUT PÊCHER. — QU’EST-CE QU’ON PEUT FAIRE ?"],
+      ["Parler des activités de la campagne","Hablar de las actividades del campo","JE ME PROMÈNE DANS LA FORÊT."],
+      ["Décrire un animal","Describir un animal","LA VACHE EST GRANDE. ELLE A QUATRE PATTES ET UNE QUEUE."],
+      ["Raconter une expérience passée","Contar una experiencia pasada","HIER, J’AI VISITÉ UNE FERME !"]],
+ lex:["Les saisons et les activités","La nature","Les activités à la campagne","Les animaux et les parties du corps","Les activités à la ferme"],
+ lexe:["Las estaciones y las actividades","La naturaleza","Las actividades en el campo","Los animales y las partes del cuerpo","Las actividades en la granja"],
+ langue:["pouvoir (je, tu, il / elle / on)","les verbes pronominaux (il / elle / on)","quelques verbes en -er au passé composé"],
+ phon:"Les sons [v] et [b]",phonEx:[["[v]","VACHE, CHEVAL, VENT"],["[b]","BOTTES, ABEILLE, BOIS"]],
+ projet:"La frise des saisons",chansons:["Quatre saisons géniales !","Les animaux de ma ferme"],jeu:"",histoire:"L’année extraordinaire de Jeanne",
+ inter:["Les cris des animaux","Des arbres magnifiques ! (cahier)"],interdis:"La découverte du monde vivant : la plante",poesie:"L’Oiseau bleu (poésie de Toussaint Cossy Guénou)",
+ voc:[["🌷","LE PRINTEMPS","la primavera"],["☀️","L’ÉTÉ","el verano"],["🍂","L’AUTOMNE","el otoño"],["⛄","L’HIVER","el invierno"],["🐄","LA VACHE","la vaca"],["🐖","LE COCHON","el cerdo"],["🐔","LA POULE","la gallina"],["🐴","LE CHEVAL","el caballo"],["🐑","LE MOUTON","la oveja"],["🦆","LE CANARD","el pato"],["🌳","L’ARBRE","el árbol"],["🎣","PÊCHER","pescar"]],
+ quiz:[["LA VACHE FAIT « COIN-COIN ».","La vaca hace «cuac».",false],["EN HIVER, IL FAIT FROID.","En invierno hace frío.",true],["« J’AI JOUÉ », C’EST DU PASSÉ.","«He jugado» es pasado.",true]],
+ idees:[["Concours des cris des animaux : en français et en espagnol (et dans d’autres langues de la classe).","Concurso de onomatopeyas de animales: en francés y en español (y en otras lenguas de la clase)."],["Planter des lentilles et observer la plante chaque semaine (lien avec Sciences).","Plantar lentejas y observar la planta cada semana (relación con Ciencias)."],["Le lundi : « Ce week-end, j’ai… » (joué, mangé, visité) avec une image.","Los lunes: «Ce week-end, j’ai…» (joué, mangé, visité) con una imagen."]],
+ astuces:[["Faire mimer les animaux pendant la chanson « Les animaux de ma ferme ».","Mimar los animales durante la canción «Les animaux de ma ferme»."],["Pour [v] / [b] : main devant la bouche ; pour [v], les dents touchent la lèvre.","Para [v] / [b]: mano delante de la boca; para la [v], los dientes tocan el labio."]],
+ ce:["CE.LE.1","CE.LE.2","CE.LE.5","CE.LE.6"],
+ fiches:[
+  {type:"relie",t:"Les quatre saisons",te:"Las cuatro estaciones",c:"Relie chaque saison à son nom.",cee:"Une cada estación con su nombre.",items:[["🌷","LE PRINTEMPS"],["☀️","L’ÉTÉ"],["🍂","L’AUTOMNE"],["⛄","L’HIVER"]]},
+  {type:"ecris",t:"Les animaux de la ferme",te:"Los animales de la granja",c:"Regarde l’animal et écris son nom. Utilise les mots de la boîte.",cee:"Mira el animal y escribe su nombre. Usa las palabras del recuadro.",items:[["🐄","VACHE"],["🐖","COCHON"],["🐔","POULE"],["🐴","CHEVAL"],["🐑","MOUTON"],["🦆","CANARD"]]},
+  {type:"relie",t:"Les cris des animaux",te:"Los sonidos de los animales",c:"Relie chaque animal à son cri.",cee:"Une cada animal con su sonido.",items:[["🐄","MEUH"],["🐔","COT-COT"],["🦆","COIN-COIN"],["🐑","BÊÊ"],["🐖","GROIN-GROIN"]]},
+  {type:"dessine",t:"Je décris un animal",te:"Describo un animal",c:"Dessine un animal de la ferme. Complète les phrases.",cee:"Dibuja un animal de la granja. Completa las frases.",lines:["C’EST UN / UNE ","IL A  ___  PATTES.","IL FAIT "],checks:["DES PLUMES","DES POILS","DES CORNES","UNE QUEUE"]},
+  {type:"classe",t:"Les saisons et les activités",te:"Las estaciones y las actividades",c:"Dans quelle saison ? Coche la bonne case.",cee:"¿En qué estación? Marca la casilla correcta.",cols:[["🌷","PRINTEMPS","primavera"],["☀️","ÉTÉ","verano"],["🍂","AUTOMNE","otoño"],["⛄","HIVER","invierno"]],items:[["🌸","CUEILLIR DES FLEURS",0],["🏊","NAGER DANS LA MER",1],["🍁","RAMASSER LES FEUILLES",2],["☃️","FAIRE UN BONHOMME DE NEIGE",3],["🍉","MANGER UNE PASTÈQUE",1],["⛷️","FAIRE DU SKI",3]]},
+  {type:"entoure",t:"Le verbe pouvoir",te:"El verbo poder",c:"Entoure la bonne forme du verbe.",cee:"Rodea la forma correcta del verbo.",rows:[["🙋","JE ___ NAGER.",["PEUX","PEUT"],0],["👉","TU ___ PÊCHER.",["PEUX","PEUT"],0],["👦","IL ___ MONTER À CHEVAL.",["PEUX","PEUT"],1],["👨‍👩‍👧","ON ___ CUEILLIR DES FLEURS.",["PEUX","PEUT"],1],["👧","ELLE ___ DONNER À MANGER AUX POULES.",["PEUX","PEUT"],1]]},
+  {type:"complete",t:"Hier, à la campagne (passé composé)",te:"Ayer, en el campo (pretérito perfecto)",c:"Complète avec les mots de la boîte.",cee:"Completa con las palabras del recuadro.",bank:["JOUÉ","MANGÉ","VISITÉ","NAGÉ","RAMASSÉ"],lines:[["🐶","HIER, J’AI ___ AVEC LE CHIEN.","JOUÉ"],["🍎","J’AI ___ UNE POMME.","MANGÉ"],["🏡","J’AI ___ LA FERME.","VISITÉ"],["🏞️","J’AI ___ DANS LA RIVIÈRE.","NAGÉ"],["🥚","J’AI ___ LES ŒUFS.","RAMASSÉ"]]},
+  {type:"entoure",t:"Les verbes pronominaux",te:"Los verbos pronominales",c:"Entoure SE ou S’.",cee:"Rodea SE o S’.",rows:[["🚶","LOUIS ___ PROMÈNE DANS LA FORÊT.",["SE","S’"],0],["🐈","LE CHAT ___ LAVE.",["SE","S’"],0],["😴","MEHDI ___ REPOSE SOUS L’ARBRE.",["SE","S’"],0],["👧","ELLE ___ APPELLE JEANNE.",["SE","S’"],1],["🤸","ON ___ AMUSE À LA FERME.",["SE","S’"],1]]},
+  {type:"son",t:"J’entends [v] ou [b] ?",te:"¿Oigo [v] o [b]?",c:"Lis le mot à voix haute. Coche le son que tu entends.",cee:"Lee la palabra en voz alta. Marca el sonido que oyes.",sons:[["[v]","V"],["[b]","B"]],items:[["🐄","VACHE",0],["🥾","BOTTES",1],["🐴","CHEVAL",0],["🐝","ABEILLE",1],["🌬️","VENT",0],["🪵","BOIS",1],["🚲","VÉLO",0],["🍌","BANANE",1]]},
+  {type:"saisons",t:"Projet : la frise des saisons",te:"Proyecto: el friso de las estaciones",c:"Dessine une activité pour chaque saison. Complète la phrase.",cee:"Dibuja una actividad para cada estación. Completa la frase."}
+ ],
+ fie:[
+  {ex:[{f:0,pts:2},{f:1,pts:2,n:4},{f:2,pts:2,n:4},{f:4,pts:2,n:4},{type:"vf",pts:2,c:"Lis le texte. Coche VRAI ou FAUX.",cee:"Lee el texto. Marca VERDADERO o FALSO.",texte:"LOUIS ET MEHDI SONT À LA CAMPAGNE. C’EST LE PRINTEMPS. IL Y A DES FLEURS PARTOUT. À LA FERME, IL Y A UNE VACHE, DEUX COCHONS ET TROIS POULES. LOUIS PEUT MONTER À CHEVAL !",items:[["C’EST L’HIVER.",false],["IL Y A DES FLEURS.",true],["IL Y A DEUX COCHONS.",true],["LOUIS PEUT MONTER À VÉLO.",false]]}]},
+  {ex:[{f:5,pts:2,n:4},{f:6,pts:2,n:4},{f:7,pts:2,n:4},{f:8,pts:2,n:6},{f:3,pts:2}]}
+ ]}
+];
+UNITS.forEach(u=>{u.kind="u";u.fie.forEach((F,i)=>{F.n=i+1;F.nom=i===0?"FIE 1 · mi-unité":"FIE 2 · fin d’unité";F.nome=i===0?"FIE 1 · mitad de la unidad":"FIE 2 · final de la unidad";});});
+const ALL=UNITS;
+const getU=id=>UNITS.find(x=>x.id===id);
+
+/* =========================================================
+   Utilitaires
+   ========================================================= */
+const $=s=>document.querySelector(s);
+const app=$("#app");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const es=(t,c="")=>t?`<span class="es ${c}">${t}</span>`:"";
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove("show"),2200);}
+function store(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+function load(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function sget(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
+function sset(k,v){try{v===null?sessionStorage.removeItem(k):sessionStorage.setItem(k,v)}catch(e){}}
+function sha256(ascii){
+  function rr(v,a){return (v>>>a)|(v<<(32-a))}
+  const mp=Math.pow,maxWord=mp(2,32);let result="",words=[],i,j;const L=ascii.length*8;const hash=[],k=[];let pc=0;const isC={};
+  for(let c=2;pc<64;c++){if(!isC[c]){for(i=0;i<313;i+=c)isC[i]=c;hash[pc]=(mp(c,.5)*maxWord)|0;k[pc++]=(mp(c,1/3)*maxWord)|0;}}
+  ascii+="\x80";while(ascii.length%64-56)ascii+="\x00";
+  for(i=0;i<ascii.length;i++){j=ascii.charCodeAt(i);if(j>>8)return;words[i>>2]|=j<<((3-i)%4)*8;}
+  words[words.length]=((L/maxWord)|0);words[words.length]=(L);let H=hash.slice(0,8);
+  for(j=0;j<words.length;){const w=words.slice(j,j+=16),oldH=H;
+    for(i=0;i<64;i++){const w15=w[i-15],w2=w[i-2],a=H[0],e=H[4];
+      const t1=H[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&H[5])^((~e)&H[6]))+k[i]+(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+      const t2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&H[1])^(a&H[2])^(H[1]&H[2]));H=[(t1+t2)|0].concat(H);H[4]=(H[4]+t1)|0;H.length=8;}
+    H=H.map((x,ix)=>(x+oldH[ix])|0);}
+  for(i=0;i<8;i++)for(j=3;j+1;j--){const b=(H[i]>>(j*8))&255;result+=((b<16)?0:"")+b.toString(16);}
+  return result;
+}
+const PW_HASH="c071d87d30ebc9b3526a5b746cde900693a3adb72fc4b8e70ae4afca4e6c8371";
+const isUnlocked=()=>sget("mf_unlock")==="1";
+let pwCb=null;
+function requireUnlock(cb,msg){
+  if(isUnlocked()){cb();return}
+  pwCb=cb;$("#pwMsg").textContent=msg||"Entre le mot de passe pour continuer.";$("#pwErr").textContent="";$("#pwInput").value="";
+  $("#pwModal").classList.add("open");setTimeout(()=>$("#pwInput").focus(),60);
+}
+function tryPw(){
+  if(sha256($("#pwInput").value.trim().toLowerCase())===PW_HASH){sset("mf_unlock","1");$("#pwModal").classList.remove("open");toast("Bienvenue Mathilde ! 🇫🇷");const c=pwCb;pwCb=null;c&&c();}
+  else{$("#pwErr").textContent="Oups ! Mot de passe incorrect. / Contraseña incorrecta.";const b=$("#pwBox");b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake");}
+}
+$("#pwOk").onclick=tryPw;
+$("#pwInput").addEventListener("keydown",e=>{if(e.key==="Enter")tryPw()});
+$("#pwCancel").onclick=()=>{$("#pwModal").classList.remove("open");pwCb=null};
+$("#pwModal").addEventListener("click",e=>{if(e.target.id==="pwModal"){$("#pwModal").classList.remove("open");pwCb=null}});
+
+/* =========================================================
+   Données privées
+   ========================================================= */
+const DB_KEY="mathildeFrancais_v1";
+let db=load(DB_KEY,null);
+if(!db||!db.eleves) db={eleves:{"2A":[],"2B":[],"2C":[]},notes:{},ver:1};
+const save=()=>{if(!store(DB_KEY,db))toast("⚠️ Impossible d’enregistrer dans ce navigateur");};
+const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-4);
+let ui=Object.assign({tab:"eleves",cls:"2A",un:"u4",sumCls:"all",sumUn:"all"},load("mathildeFrancais_ui",{}));
+const saveUi=()=>store("mathildeFrancais_ui",ui);
+const clsOf=id=>CLASSES.find(c=>c.id===id);
+const TYPE_NOM={relie:"Relie",ecris:"J’écris les mots",maison:"Je localise",entoure:"J’entoure",classe:"Je classe",complete:"Je complète",son:"Phonétique",vf:"Je lis",soupe:"Soupe de mots",dessine:"Je dessine et j’écris",plan:"Le plan",saisons:"La frise"};
+
+/* =========================================================
+   Vues publiques
+   ========================================================= */
+function ucard(u){
+  return `<a class="card ucard" href="#/unite/${u.id}">
+    <div class="art" style="background:${u.bg}"><span class="e">${u.ico}</span><span class="num">${u.n}</span><span class="pg">${TRI[u.tri-1].fr}</span></div>
+    <div class="body"><h3>${u.t}${es(u.te)}</h3><p>${u.com.map(c=>c[0]).join(" · ")}</p>
+    <div class="meta"><span class="chip t${u.tri}">10 fiches</span><span class="chip">FIE 1 + FIE 2</span><span class="chip">${u.chansons.length} chansons</span></div></div></a>`;
+}
+function vAccueil(){
+  return `<div class="view">
+  <section class="hero"><div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Bonjour les enfants ! 🇫🇷</span>${es("¡Hola, niños y niñas!")}
+      <h1 class="big">Mathilde <em>Français</em></h1>
+      <p class="es" style="font-size:18px;margin:-4px 0 12px">Francés · 2.º de Primaria</p>
+      <p class="lead">Les unités 4, 5 et 6 de <b>Passe-passe</b> : une unité par trimestre, avec des diaporamas, 10 fiches par unité et deux <b>FIE</b> (fiches individuelles évaluables) écrites en majuscules.${es("Las unidades 4, 5 y 6 de <b>Passe-passe</b>: una unidad por trimestre, con presentaciones, 10 fichas por unidad y dos <b>FIE</b> (fichas individuales evaluables) escritas en mayúsculas.")}</p>
+      <div class="cta"><a class="btn green" href="#/unites">Les unités → <small>/ unidades</small></a><a class="btn" href="#/calendrier">📅 Calendrier</a><a class="btn sun" href="#/prof">🔒 Espace Mathilde</a></div>
+      <div class="chips" style="margin-top:20px"><span class="chip t1">2º A · 2º B · 2º C</span><span class="chip">3 séances / semaine<span class="es">3 sesiones</span></span><span class="chip">Passe-passe</span></div>
+    </div>
+    <div class="earth"><svg viewBox="0 0 400 400" aria-hidden="true">
+      <g class="float"><rect x="70" y="90" width="260" height="190" rx="24" fill="#fff" stroke="#22312a" stroke-width="6"/><rect x="70" y="90" width="87" height="190" rx="24" fill="#2563c9"/><rect x="243" y="90" width="87" height="190" rx="24" fill="#e8553d"/><rect x="140" y="90" width="20" height="190" fill="#2563c9"/><rect x="240" y="90" width="20" height="190" fill="#e8553d"/><rect x="70" y="90" width="260" height="190" rx="24" fill="none" stroke="#22312a" stroke-width="6"/></g>
+      <text x="200" y="200" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="58" fill="#22312a">ABC</text>
+      <text x="40" y="360" font-size="56">🏠</text><text x="170" y="370" font-size="56">🏙️</text><text x="300" y="360" font-size="56">🐄</text><text x="320" y="70" font-size="48">💬</text>
+    </svg></div>
+  </div></section>
+  <section class="block"><div class="wrap">
+    <div class="banner"><div class="em">📝</div><div><b>FIE = fiche individuelle évaluable.</b> Deux par unité (à la moitié et à la fin), sur une feuille A4 recto verso, tout en MAJUSCULES, avec en-tête (nom, date, numéro de liste, groupe) et les étapes 1. JE LIS 📖 2. JE PENSE 🤔 3. J’ÉCRIS ✏️.${es("<b>FIE = ficha individual evaluable.</b> Dos por unidad (a mitad y al final), en una hoja A4 por las dos caras, todo en MAYÚSCULAS, con encabezado (nombre, fecha, número de lista, grupo) y los pasos 1. LEO 2. PIENSO 3. ESCRIBO.")}</div></div>
+  </div></section>
+  <section class="block"><div class="wrap">
+    <h2 class="sec">Les unités <span class="hand">une par trimestre</span>${es("Las unidades · una por trimestre","lg")}</h2>
+    <div class="grid g3" style="margin-top:14px">${UNITS.map(ucard).join("")}</div>
+    <p class="small" style="margin-top:16px">À la fin du cahier : <i>Mon dico illustré</i>, <i>Les chansons de Passe-passe</i> et <i>Rimes et chansons</i>.${es("Al final del cuaderno: Mon dico illustré, Les chansons de Passe-passe y Rimes et chansons.")}</p>
+  </div></section></div>`;
+}
+function vUnites(){
+  return `<div class="view"><section class="block"><div class="wrap">
+    <h2 class="sec">Les unités <span class="hand">Passe-passe</span>${es("Las unidades","lg")}</h2>
+    <p class="sub">Unité 4 → 1er trimestre · Unité 5 → 2e trimestre · Unité 6 → 3e trimestre. Chaque unité : diaporama, 10 fiches, FIE 1 (mi-unité), FIE 2 (fin d’unité), corrigé et rubrique.${es("Unidad 4 → 1.er trimestre · Unidad 5 → 2.º · Unidad 6 → 3.º. Cada unidad: presentación, 10 fichas, FIE 1 (a mitad), FIE 2 (al final), solucionario y rúbrica.")}</p>
+    <div class="grid g3">${UNITS.map(ucard).join("")}</div>
+  </div></section></div>`;
+}
+function rubTable(){
+  return `<div class="tbl-scroll"><table class="rub"><thead><tr><th>Critère<span class="es nob">Criterio</span></th>${LEVELS.map(l=>`<th class="lv${l.n}">${l.n} · ${l.nom}<span class="es nob">${l.es}</span></th>`).join("")}</tr></thead><tbody>
+  ${RUB.map(r=>`<tr><td>${r.c}${es(r.ce)}</td>${r.d.map(d=>`<td>${d}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+  <p class="small" style="margin-top:10px">Note de l’unité = moyenne de la FIE 1, de la FIE 2 et de la rubrique (niveaux × 2,5).${es("Nota de la unidad = media de la FIE 1, la FIE 2 y la rúbrica (niveles × 2,5). IN &lt;5 · SU 5 · BI 6 · NT 7-8 · SB 9-10.")}</p>`;
+}
+function quizHTML(list,key){
+  return `<div class="quiz">${list.map((q,i)=>`<div class="qrow"><div class="q">${q[0]}${es(q[1])}</div><button data-qz="${key}-${i}" data-v="1" data-a="${q[2]?1:0}">😀 VRAI</button><button data-qz="${key}-${i}" data-v="0" data-a="${q[2]?1:0}">🙁 FAUX</button><span class="fb" id="fb-${key}-${i}"></span></div>`).join("")}</div>`;
+}
+function fieUses(u,k){return new Set(u.fie[k].ex.filter(e=>e.f!=null).map(e=>e.f));}
+function vUnite(id){
+  const u=getU(id); if(!u) return vUnites();
+  const i=UNITS.indexOf(u),prev=UNITS[i-1],next=UNITS[i+1];
+  const f1=fieUses(u,0);
+  const rows=[["Communication",u.com.map((c,k)=>`${k+1}. ${c[0]}${es(c[1])}`).join("<br>")],["Lexique",u.lex.map((l,k)=>`${l}${es(u.lexe[k])}`).join("")],["Découverte de la langue",u.langue.join("<br>")],["Phonétique",u.phon],["Le projet",u.projet],["Les chansons",u.chansons.join("<br>")],["Le jeu",u.jeu||"—"],["L’histoire",u.histoire||"—"],["Interculturel",u.inter.join("<br>")],["Interdisciplinarité",u.interdis],["Poésies et comptines",u.poesie]];
+  return `<div class="view"><div class="wrap">
+    <a class="back" href="#/unites">← Toutes les unités <small style="font-style:italic;opacity:.7">/ Todas las unidades</small></a>
+    <div class="dhero"><div>
+      <div class="chips"><span class="chip t${u.tri}">Unité ${u.n} · ${TRI[u.tri-1].fr}<span class="es">${TRI[u.tri-1].es}</span></span><span class="chip">Passe-passe</span></div>
+      <h1 class="ptitle">${u.t}${es(u.te)}</h1><p class="lead" style="margin:0">Avec ${u.persos}.</p>
+    </div><div class="bigico" style="background:${u.bg}">${u.ico}</div></div>
+    <div class="actionbar"><span class="t">${u.ico} <span>Pour la classe<span class="es" style="color:#c9d3c4">Para la clase</span></span> ${isUnlocked()?'<span class="unlock-badge">✓ déverrouillé</span>':''}</span>
+      <button class="btn sm sun" data-show="${u.id}">▶ Diaporama <small>/ presentación</small></button>
+      <button class="btn sm red" data-print="fie1" data-id="${u.id}">📝 FIE 1</button><button class="btn sm red" data-print="fie2" data-id="${u.id}">📝 FIE 2</button>
+      <button class="btn sm" data-print="corr" data-id="${u.id}">🔑 Corrigé <small>/ soluciones</small></button>
+      <button class="btn sm green" data-print="all" data-id="${u.id}">🖨️ 10 fiches</button>
+    </div>
+    <div class="dgrid">
+      <div class="card full"><h4><span class="ic">📋</span><span class="hb">Au programme (index du livre)${es("Contenidos (índice del libro)")}</span></h4>
+        <div class="tbl-scroll"><table class="map">${rows.map(r=>`<tr><th style="background:${u.bg};color:var(--ink);width:24%">${r[0]}</th><td>${r[1]}</td></tr>`).join("")}</table></div></div>
+      <div class="card full"><h4><span class="ic">🗣️</span><span class="hb">Les phrases clés${es("Las frases clave")}</span></h4>
+        <div class="discover">${u.com.map((c,k)=>`<div class="dis" style="--uc2:${u.bg}"><b>${k+1}. ${c[0]}${es(c[1])}</b><p style="font-weight:800;margin-top:6px">${c[2]}</p></div>`).join("")}</div></div>
+      <div class="card full"><h4><span class="ic">🖼️</span><span class="hb">Les mots${es("Las palabras · francés → español")}</span></h4><div class="vocab">${u.voc.map(([e,f,s])=>`<div><span class="e">${e}</span><b>${f}</b><span>${s}</span></div>`).join("")}</div></div>
+      <div class="card full"><h4><span class="ic">📝</span><span class="hb">Les 10 fiches et les FIE${es("Las 10 fichas y las FIE · una ficha impresa por niño")}</span></h4>
+        <div class="fgrid">${u.fiches.map((f,k)=>`<div class="fcard"><div class="fn" style="background:${u.col}">${k+1}</div><div style="flex:1"><b>${f.t}</b>${es(f.te)}<div class="small">${TYPE_NOM[f.type]} · ${f1.has(k)?"avant la FIE 1":"avant la FIE 2"}</div></div><button class="btn sm" data-print="f${k}" data-id="${u.id}">🖨️</button></div>`).join("")}
+          ${u.fie.map((F,k)=>`<div class="fcard fie"><div class="fn" style="background:#22312a">F${k+1}</div><div style="flex:1"><b>${F.nom}</b>${es(F.nome)}<div class="small">A4 recto verso · ${F.ex.length} exercices · /10</div></div><button class="btn sm red" data-print="fie${k+1}" data-id="${u.id}">🖨️</button></div>`).join("")}</div></div>
+      <div class="card"><h4><span class="ic">🔤</span><span class="hb">Découverte de la langue${es("Descubrimiento de la lengua")}</span></h4><ul class="dots">${u.langue.map(l=>`<li>${l}</li>`).join("")}</ul>
+        <h4 style="margin-top:16px"><span class="ic">👄</span><span class="hb">${u.phon}${es("Fonética")}</span></h4><ul class="dots">${u.phonEx.map(p=>`<li><b class="ipa">${p[0]}</b> ${p[1]}</li>`).join("")}</ul></div>
+      <div class="card"><h4><span class="ic">🎲</span><span class="hb">Vrai ou faux ?${es("¿Verdadero o falso?")}</span></h4>${quizHTML(u.quiz,u.id)}</div>
+      <div class="card"><h4><span class="ic">🌟</span><span class="hb">Idées d’activités${es("Ideas de actividades")}</span></h4><ul class="dots">${u.idees.map(x=>`<li>${x[0]}${es(x[1])}</li>`).join("")}</ul></div>
+      <div class="card"><h4><span class="ic">🪄</span><span class="hb">Astuces de Mathilde${es("Trucos de Mathilde")}</span></h4><ul class="dots">${u.astuces.map(x=>`<li>${x[0]}${es(x[1])}</li>`).join("")}
+        <li>Élève TEL : FIE et fiches en majuscules, consignes lues à voix haute, une consigne à la fois.${es("Alumno con TEL: FIE y fichas en mayúsculas, consignas leídas en voz alta, una consigna cada vez.")}</li></ul></div>
+      <div class="card full"><h4><span class="ic">📊</span><span class="hb">Rubrique de l’unité${es("Rúbrica de la unidad")}</span></h4>${rubTable()}</div>
+      <div class="card full" style="background:var(--paper2)"><h4><span class="ic">📘</span><span class="hb">Référence curriculaire (Aragon)${es("Referencia curricular (Aragón) · Lengua Extranjera, 1.er ciclo")}</span></h4>
+        <ul class="dots" style="font-size:14px">${u.ce.map(c=>`<li><b>${c}</b> · ${CE[c].t} — ${CE[c].d}</li>`).join("")}</ul></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;margin-top:28px;gap:10px;flex-wrap:wrap">${prev?`<a class="btn" href="#/unite/${prev.id}">← Unité ${prev.n}</a>`:"<span></span>"}${next?`<a class="btn green" href="#/unite/${next.id}">Unité ${next.n} →</a>`:""}</div>
+  </div></div>`;
+}
+function vCalendrier(){
+  return `<div class="view"><section class="block"><div class="wrap">
+    <h2 class="sec">Le calendrier <span class="hand">une unité par trimestre</span>${es("El calendario · una unidad por trimestre","lg")}</h2>
+    <p class="sub">Chaque groupe a <b>3 séances de 45 minutes par semaine</b>. Dans chaque unité : on travaille les fiches marquées « avant la FIE 1 », on fait la <b>FIE 1</b> à la moitié de l’unité, puis les autres fiches et la <b>FIE 2</b> à la fin. Les fiches servent aussi aux élèves qui finissent vite.${es("Cada grupo tiene <b>3 sesiones de 45 minutos por semana</b>. En cada unidad: se trabajan las fichas marcadas «antes de la FIE 1», se hace la <b>FIE 1</b> a mitad de unidad, luego el resto de fichas y la <b>FIE 2</b> al final. Las fichas sirven también para quien termina pronto.")}</p>
+    <div class="timeline">${UNITS.map(u=>{const f1=fieUses(u,0);const A=u.fiches.map((f,k)=>[f,k]).filter(([f,k])=>f1.has(k)),B=u.fiches.map((f,k)=>[f,k]).filter(([f,k])=>!f1.has(k));
+      const it=([f,k])=>`<a href="#/unite/${u.id}"><i style="background:${u.bg}">${k+1}</i><span>${f.t}<span class="es nob" style="font-size:12px">${f.te}</span></span></a>`;
+      return `<div class="tl" style="--mc:${u.col}"><h3>${TRI[u.tri-1].fr} · Unité ${u.n}${es(TRI[u.tri-1].es+" · "+u.te,"lg")}</h3><p class="note"><b>${u.t}</b></p>
+      <div class="tl-items">${A.map(it).join("")}<a href="#/unite/${u.id}" style="background:#22312a;color:#fff"><i style="background:#e8553d;color:#fff">📝</i>FIE 1</a>${B.map(it).join("")}<a href="#/unite/${u.id}" style="background:#22312a;color:#fff"><i style="background:#e8553d;color:#fff">📝</i>FIE 2</a></div></div>`}).join("")}</div>
+  </div></section></div>`;
+}
+function horTable(only){
+  const cls=k=>({fr:"frm",fr0:"fr",nl:"nl",oth:"oth"}[k]);
+  return `<div class="tbl-scroll"><table class="hor"><thead><tr><th></th>${HORAIRE.jours.map((j,i)=>`<th>${j}<span class="es nob" style="font-size:12px">${HORAIRE.joursEs[i]}</span></th>`).join("")}</tr></thead><tbody>
+  ${HORAIRE.rows.filter(r=>!only||r[1]==="REC"||r[1].some(c=>c[0]==="fr")).map(([h,cells])=>cells==="REC"?`<tr><td class="h">${h}</td><td class="rec" colspan="5">RÉCRÉATION · RECREO</td></tr>`:`<tr><td class="h">${h}</td>${cells.map(([k,l])=>only&&k!=="fr"?`<td></td>`:`<td class="${cls(k)}">${l}</td>`).join("")}</tr>`).join("")}
+  </tbody></table></div>`;
+}
+function vHoraire(){
+  const per={};CLASSES.forEach(c=>per[c.id]=[]);
+  HORAIRE.rows.forEach(([h,cells])=>{if(cells==="REC")return;cells.forEach(([k,l],d)=>{if(k==="fr"){const m=l.match(/2º ([ABC])/);if(m)per["2"+m[1]].push({d,h});}})});
+  return `<div class="view"><section class="block"><div class="wrap">
+    <h2 class="sec">L’horaire <span class="hand">de français</span>${es("El horario de francés","lg")}</h2>
+    ${horTable(true)}
+    <div class="clsgrid" style="margin-top:20px">${CLASSES.map(c=>`<div class="clsbox" style="--cls:${c.col}"><h3>${c.nom}</h3><ul style="padding-left:18px;margin:0">${per[c.id].sort((a,b)=>a.d-b.d).map(s=>`<li><b>${HORAIRE.jours[s.d]}</b> ${s.h}<span class="es nob" style="display:inline;margin-left:4px">${HORAIRE.joursEs[s.d]}</span></li>`).join("")}</ul></div>`).join("")}</div>
+  </div></section></div>`;
+}
+function vCurriculum(){
+  return `<div class="view"><section class="block"><div class="wrap">
+    <h2 class="sec">Le curriculum d’Aragon <span class="hand">BOA</span>${es("Currículo de Aragón","lg")}</h2>
+    <p class="sub">Área de <b>Lengua Extranjera (Francés)</b>, 2.º de Primaria (primer ciclo). Orden ECD/1112/2022, modificada por la Orden ECD/866/2024. Redacción sintetizada de las competencias específicas: para documentos oficiales, copiar literalmente del Anexo del BOA.</p>
+    <div class="ce-grid">${Object.entries(CE).map(([k,v])=>`<div class="ce" style="--cc:var(--leaf)"><div class="code">${k}</div><b>${v.t}</b><p class="small" style="font-size:13.5px;margin:6px 0 0">${v.d}</p></div>`).join("")}</div>
+    <h3 style="font-family:var(--f-title);font-size:25px;margin:26px 0 10px">Unités et compétences${es("Unidades y competencias","lg")}</h3>
+    <div class="tbl-scroll"><table class="map"><thead><tr><th>Unidad</th><th>Trimestre</th>${Object.keys(CE).map(k=>`<th>${k}</th>`).join("")}</tr></thead><tbody>
+    ${UNITS.map(u=>`<tr><td><a href="#/unite/${u.id}"><b>${u.n}. ${u.t}</b></a></td><td>${u.tri}.º</td>${Object.keys(CE).map(k=>`<td style="text-align:center">${u.ce.includes(k)?"●":""}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+    <div class="grid g3" style="margin-top:22px">
+      <div class="card"><h4><span class="ic">📊</span><span class="hb">Evaluación</span></h4><p style="margin:0;font-size:15px">Continua y formativa. Por unidad: FIE 1 (a mitad), FIE 2 (al final) y rúbrica de 4 destrezas (escucho, hablo, leo, escribo). Nota de la unidad = media de las tres.</p></div>
+      <div class="card"><h4><span class="ic">♿</span><span class="hb">DUA y TEL</span></h4><p style="margin:0;font-size:15px">FIE y fichas en mayúsculas, con tipografía clara, pasos fijos (leo, pienso, escribo) e iconos, consignas cortas y traducidas, banco de palabras y casillas de letras.</p></div>
+      <div class="card"><h4><span class="ic">🌍</span><span class="hb">Interculturalidad</span></h4><p style="margin:0;font-size:15px">Secciones «Toi, moi, nous !» del libro: la casa, la ciudad y las señales, los sonidos de los animales y los árboles.</p></div>
+    </div>
+  </div></section></div>`;
+}
+
+/* =========================================================
+   Diaporama
+   ========================================================= */
+let SL={list:[],i:0,es:true};
+function buildSlides(u){
+  const s=[],bg=u.bg,sc=u.col,W="#fffffa";
+  s.push({bg,sc,h:`<div class="s-kick">Unité ${u.n} · ${TRI[u.tri-1].fr}</div><div class="s-emo">${u.ico}</div><div class="s-title">${u.t}</div><div class="s-es">${u.te}</div>`});
+  u.com.forEach((c,k)=>s.push({bg:W,sc,h:`<div class="s-kick">💬 ${k+1}. ${c[0]}</div><div class="s-es" style="margin-top:0">${c[1]}</div><div class="s-title" style="font-size:5cqw;margin-top:2cqw">${c[2]}</div>`}));
+  for(let p=0;p<u.voc.length;p+=6)s.push({bg:W,sc,h:`<div class="s-kick">🖼️ Les mots</div><div class="s-voc" style="grid-template-columns:repeat(3,1fr)">${u.voc.slice(p,p+6).map(([e,f,x])=>`<div><span class="e">${e}</span><b>${f}</b><i class="s-es" style="display:block;margin:0;font-size:1.6cqw;max-width:none">${x}</i></div>`).join("")}</div>`});
+  s.push({bg:W,sc,h:`<div class="s-kick">🔤 Découverte de la langue</div>${u.langue.map(l=>`<div class="s-txt" style="font-size:4.4cqw;margin:1cqw 0">${l}</div>`).join("")}`});
+  s.push({bg:W,sc,h:`<div class="s-kick">👄 ${u.phon}</div>${u.phonEx.map(p=>`<div class="s-txt" style="font-size:4.4cqw;margin:1cqw 0"><span class="ipa" style="color:${sc}">${p[0]}</span> ${p[1]}</div>`).join("")}`});
+  u.quiz.forEach(q=>s.push({bg:W,sc,tf:q[2],h:`<div class="s-kick">🎲 Vrai ou faux ?</div><div class="s-txt" style="font-size:4.4cqw">${q[0]}</div><div class="s-es">${q[1]}</div><div class="s-tf"><button data-tf="1">😀 VRAI</button><button data-tf="0">🙁 FAUX</button></div><div class="s-ans"></div>`}));
+  s.push({bg,sc,h:`<div class="s-kick">🎵 Les chansons</div>${u.chansons.map(c=>`<div class="s-title" style="font-size:4.6cqw">${c}</div>`).join("")}<div class="s-badge">🚀 Projet : ${u.projet}</div>`});
+  s.push({bg,sc,h:`<div class="s-emo">🎉</div><div class="s-title">Bravo les enfants !</div><div class="s-es">¡Muy bien, niños!</div>`});
+  return s;
+}
+
+function openShow(id){SL.list=buildSlides(getU(id));SL.i=0;$("#show").classList.add("open");drawSlide();}
+function drawSlide(){
+  const s=SL.list[SL.i],st=$("#stage");st.style.setProperty("--sbg",s.bg);st.style.setProperty("--sc",s.sc);st.innerHTML=s.h;
+  st.classList.toggle("noes",!SL.es);
+  $("#sDots").innerHTML=SL.list.map((_,k)=>`<i class="${k===SL.i?"on":""}"></i>`).join("");
+  st.querySelectorAll("[data-tf]").forEach(b=>b.onclick=()=>{const ok=(+b.dataset.tf===1)===s.tf;b.classList.add(ok?"ok":"ko");st.querySelector(".s-ans").textContent=ok?"✅ Bravo !":"❌ Essaie encore !";});
+}
+function closeShow(){$("#show").classList.remove("open");try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}}
+$("#sPrev").onclick=()=>{if(SL.i>0){SL.i--;drawSlide()}};
+$("#sNext").onclick=()=>{if(SL.i<SL.list.length-1){SL.i++;drawSlide()}};
+$("#sEs").onclick=()=>{SL.es=!SL.es;drawSlide()};
+$("#sClose").onclick=closeShow;
+$("#sFull").onclick=()=>{try{const el=$("#show");document.fullscreenElement?document.exitFullscreen():el.requestFullscreen()}catch(e){}};
+document.addEventListener("keydown",e=>{
+  if($("#show").classList.contains("open")){
+    if(e.key==="ArrowRight"||e.key===" "||e.key==="PageDown"){e.preventDefault();$("#sNext").click()}
+    else if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();$("#sPrev").click()}
+    else if(e.key==="Escape"){closeShow()}
+  } else if(e.key==="Escape"){$("#pwModal").classList.remove("open")}
+});
+let tx=null;$("#show").addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
+$("#show").addEventListener("touchend",e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)(dx<0?$("#sNext"):$("#sPrev")).click();tx=null});
+
+/* =========================================================
+   Impression : fiches et FIE (tout en MAJUSCULES)
+   ========================================================= */
+const shift=L=>L>3?2:1;
+const lim=(a,n)=>n?a.slice(0,n):a;
+function stripAcc(s){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Z]/g,"");}
+function boxes(w){return `<span class="lbox">${[...w].map(ch=>ch===" "||ch==="-"||ch==="’"?`<i class="gap">${ch===" "?"":ch}</i>`:"<i></i>").join("")}</span>`;}
+function soupe(words,seed){
+  const N=10,g=Array.from({length:N},()=>Array(N).fill(""));let r=seed||7;const rnd=()=>{r=(r*9301+49297)%233280;return r/233280};
+  const W=words.map(stripAcc);
+  W.forEach((w,k)=>{for(let t=0;t<300;t++){const h=(k%2===0)||rnd()<.3,x=Math.floor(rnd()*(N-(h?w.length:0))),y=Math.floor(rnd()*(N-(h?0:w.length)));
+    let ok=true;for(let i=0;i<w.length;i++){const c=g[h?y:y+i][h?x+i:x];if(c&&c!==w[i]){ok=false;break}}
+    if(ok){for(let i=0;i<w.length;i++)g[h?y:y+i][h?x+i:x]=w[i];break}}});
+  const AB="ABCDEFGHIJLMNOPRSTUV";
+  return `<table class="soupe">${g.map(row=>`<tr>${row.map(c=>`<td>${c||AB[Math.floor(rnd()*AB.length)]}</td>`).join("")}</tr>`).join("")}</table>`;
+}
+const ROOMS={HG:"EN HAUT · À GAUCHE",HD:"EN HAUT · À DROITE",BG:"EN BAS · À GAUCHE",BD:"EN BAS · À DROITE"};
+function maisonSVG(objs){
+  const pos={HG:[150,150],HD:[350,150],BG:[150,270],BD:[350,270]};
+  return `<svg viewBox="0 0 500 330" class="msvg"><path d="M40 95 L250 15 L460 95Z" fill="#fde6d2" stroke="#222" stroke-width="4"/><rect x="50" y="95" width="400" height="230" fill="#fff" stroke="#222" stroke-width="4"/>
+   <line x1="50" y1="210" x2="450" y2="210" stroke="#222" stroke-width="4"/><line x1="250" y1="95" x2="250" y2="325" stroke="#222" stroke-width="4"/>
+   <g font-family="Andika,Nunito,sans-serif" font-size="15" font-weight="700" fill="#666"><text x="60" y="117">🛌 CHAMBRE</text><text x="260" y="117">🛁 SALLE DE BAINS</text><text x="60" y="232">🍳 CUISINE</text><text x="260" y="232">📺 SALON</text></g>
+   ${objs.map(o=>`<text x="${pos[o[2]][0]}" y="${pos[o[2]][1]+20}" font-size="54" text-anchor="middle">${o[0]}</text>`).join("")}</svg>`;
+}
+function planHTML(){
+  const C=[["🥖","LA BOULANGERIE"],["🎬","LE CINÉMA"],["🚉","LA GARE"],["📮","LA POSTE"],["⬆️",""],["🏫","L’ÉCOLE"],["🏞️","LE PARC"],["🏠","TU ES ICI"],["🏥","L’HÔPITAL"]];
+  return `<div class="plan">${C.map(([e,t],i)=>`<div class="${i===4?"rue":""}${i===7?" home":""}"><span>${e}</span>${t}</div>`).join("")}</div>`;
+}
+/* Corps de chaque type d’activité */
+function body(f,n,fie){
+  const it=lim(f.items||[],n);
+  switch(f.type){
+    case "relie":{const L=it,s=shift(L.length),R=L.map((_,i)=>L[(i+s)%L.length]);
+      return `<div class="relie ${f.txt?"txt":""} ${f.num?"num":""}">${L.map((v,i)=>`<div class="l">${v[0]} <span class="dot"></span></div><div></div><div class="r"><span class="dot"></span> ${R[i][1]}</div>`).join("")}</div>`;}
+    case "ecris":{const bank=[...it].sort((a,b)=>a[1].localeCompare(b[1]));
+      return `<div class="bank">${bank.map(x=>x[1]).join(" · ")}</div><div class="ecris">${it.map(([e,w])=>`<div><span class="e">${e}</span>${boxes(w)}</div>`).join("")}</div>`;}
+    case "maison":{const o=lim(f.objs,n);return `${maisonSVG(o)}<div class="qlist">${o.map(([e,w])=>`<div><b>${e} OÙ EST ${w} ?</b> <span class="opt">EN HAUT</span><span class="opt">EN BAS</span> · <span class="opt">À GAUCHE</span><span class="opt">À DROITE</span></div>`).join("")}</div>`;}
+    case "entoure":{const r=lim(f.rows,n);return `<div class="qlist">${r.map(([e,t,o])=>`<div><span class="e">${e}</span> <b>${t.replace("___","<u class='blank'></u>")}</b><span style="flex:1"></span>${o.map(x=>`<span class="opt">${x}</span>`).join("")}</div>`).join("")}</div>`;}
+    case "classe":return `<table class="cl"><thead><tr><th></th>${f.cols.map(c=>`<th>${c[0]} ${c[1]}<span class="sh-es">${c[2]}</span></th>`).join("")}</tr></thead><tbody>${it.map(([e,l])=>`<tr><td class="it"><span>${e}</span>${l}</td>${f.cols.map(()=>`<td><span class="bx"></span></td>`).join("")}</tr>`).join("")}</tbody></table>`;
+    case "complete":{const L=lim(f.lines,n),bk=f.bank.filter(b=>L.some(l=>l[2]===b));
+      return `<div class="bank">${bk.join(" · ")}</div><div class="qlist">${L.map(([e,t])=>`<div><span class="e">${e}</span> <b>${t.replace("___","<u class='blank wide'></u>")}</b></div>`).join("")}</div>`;}
+    case "son":return `<table class="cl"><thead><tr><th></th>${f.sons.map(s=>`<th><span class="ipa">${s[0]}</span><br>${s[1]}</th>`).join("")}</tr></thead><tbody>${it.map(([e,w])=>`<tr><td class="it"><span>${e}</span>${w}</td>${f.sons.map(()=>`<td><span class="bx"></span></td>`).join("")}</tr>`).join("")}</tbody></table>`;
+    case "vf":return `<div class="texte">📖 ${f.texte}</div><div class="vf">${lim(f.items,n).map(q=>`<div><span class="s">${q[0]}</span><span class="o"><span>😀 VRAI</span><span>🙁 FAUX</span></span></div>`).join("")}</div>`;
+    case "soupe":return `<div class="bank">${f.words.join(" · ")}</div><div style="display:flex;justify-content:center">${soupe(f.words,f.words.length*13)}</div>`;
+    case "dessine":return `<div class="drawbox" style="height:${f.h||(fie?60:150)}mm"><small>✏️</small></div><div class="lines">${(f.lines||[]).map(l=>`<div>${l}</div>`).join("")}</div>${f.checks?`<div class="checks">${f.checks.map(c=>`<span>${c}</span>`).join("")}</div>`:""}`;
+    case "plan":{const q=lim(f.q,n);return `${planHTML()}<div class="qlist">${q.map(([d],i)=>`<div><b>${i+1}. 🏠 ➜ ${d}</b><span style="flex:1"></span>JE SUIS À <u class="blank wide"></u></div>`).join("")}</div>`;}
+    case "saisons":return `<div class="cases">${[["🌷","AU PRINTEMPS","primavera"],["☀️","EN ÉTÉ","verano"],["🍂","EN AUTOMNE","otoño"],["⛄","EN HIVER","invierno"]].map(([e,t,x])=>`<div><span>${e}</span>${t}<span class="sh-es">${x}</span><div style="height:46mm"></div><div class="lines"><div>JE PEUX </div></div></div>`).join("")}</div>`;
+  }
+  return "";
+}
+function answers(f,n){
+  const it=lim(f.items||[],n);
+  switch(f.type){
+    case "relie":return it.map(v=>`${v[0]} → ${v[1]}`).join(" · ");
+    case "ecris":return it.map(v=>`${v[0]} ${v[1]}`).join(" · ");
+    case "maison":return lim(f.objs,n).map(o=>`${o[1]} : ${ROOMS[o[2]]}`).join(" · ");
+    case "entoure":return lim(f.rows,n).map(r=>r[1].replace("___",r[2][r[3]])).join(" · ");
+    case "classe":return it.map(v=>`${v[1]} → ${f.cols[v[2]][1]}`).join(" · ");
+    case "complete":return lim(f.lines,n).filter(l=>l[2]).map(l=>l[1].replace("___",l[2])).join(" · ");
+    case "son":return it.map(v=>`${v[1]} → ${f.sons[v[2]][0]}`).join(" · ");
+    case "vf":return lim(f.items,n).map(q=>`${q[0]} ${q[1]?"VRAI":"FAUX"}`).join(" · ");
+    case "plan":return lim(f.q,n).map(q=>`${q[0]} → ${q[1]}`).join(" · ");
+    case "soupe":return f.words.join(", ");
+  }
+  return "RÉPONSE LIBRE (respuesta libre)";
+}
+const LOGO=`<div class="lg">Mathilde <span>Français</span></div>`;
+const idRow=`<div class="sh-id4"><div>NOM ET PRÉNOM <i>/ NOMBRE</i> :</div><div>DATE <i>/ FECHA</i> :</div><div>Nº DE LISTE <i>/ Nº</i> :</div><div>GROUPE <i>/ GRUPO</i> : 2º ___</div></div>`;
+const steps=`<div class="steps3"><div><b>1</b> JE LIS 📖<span class="sh-es">LEO</span></div><div><b>2</b> JE PENSE 🤔<span class="sh-es">PIENSO</span></div><div><b>3</b> J’ÉCRIS ✏️<span class="sh-es">ESCRIBO</span></div></div>`;
+const autoeval=`<div class="sh-auto"><b>MON AUTOÉVALUATION <i class="sh-sm">/ AUTOEVALUACIÓN</i></b><div class="f"><div><span>😀</span>J’AI RÉUSSI</div><div><span>😐</span>PRESQUE</div><div><span>🙁</span>DIFFICILE</div></div></div>`;
+function ficheHTML(u,k){
+  const f=u.fiches[k];
+  return `<div class="sheet up"><div class="sh-head">${LOGO}<div class="nb" style="background:${u.col};color:#fff;border-color:${u.col}">FICHE ${k+1} · UNITÉ ${u.n}</div></div>${idRow}
+   <div class="sh-title">${f.t}<span class="sh-es">${f.te}</span></div>
+   <div class="sh-act"><h5><span class="n">✏️</span><span>${f.c}<span class="sh-es">${f.cee}</span></span></h5>${body(f,0,false)}</div>${autoeval}</div>`;
+}
+function exSpec(u,e){return e.f!=null?Object.assign({},u.fiches[e.f],e):e;}
+function exBlock(u,e,i){
+  const f=exSpec(u,e);
+  return `<div class="sh-act ex"><h5><span class="n">${i+1}</span><span style="flex:1">${f.c}<span class="sh-es">${f.cee}</span></span><span class="ico">📖🤔✏️</span><span class="pts">___ / ${e.pts}</span></h5>${body(f,e.n,true)}</div>`;
+}
+function measure(html){const d=document.createElement("div");d.style.cssText="position:absolute;left:-9999px;top:0;width:190mm;visibility:hidden";d.innerHTML=html;document.body.appendChild(d);const r=d.firstElementChild.getBoundingClientRect().height;d.remove();return r;}
+function fieHTML(u,k){
+  const F=u.fie[k],LIMIT=277*3.7795*0.97;
+  const head1=`<div class="sh-head">${LOGO}<div class="nb big">FIE ${k+1}</div></div><div class="fie-t">FICHE INDIVIDUELLE ÉVALUABLE · UNITÉ ${u.n} : ${u.t}<span class="sh-es">FICHA INDIVIDUAL EVALUABLE · ${k===0?"MITAD DE LA UNIDAD":"FINAL DE LA UNIDAD"}</span></div>${idRow}${steps}`;
+  const head2=`<div class="sh-head">${LOGO}<div class="nb">FIE ${k+1} · UNITÉ ${u.n} · VERSO</div></div>${steps}`;
+  const tourne=`<div class="tourne">TOURNE LA FEUILLE ➜ <i>/ DA LA VUELTA</i></div>`;
+  const end=`<div class="fie-end">${autoeval}<div class="note">NOTE<br><b>____ / 10</b></div></div>`;
+  for(const mode of ["","compact","compact compact2"]){
+    const W=x=>`<div class="sheet up fie ${mode}">${x}</div>`;
+    const blocks=F.ex.map((e,i)=>exBlock(u,e,i));
+    const hb=blocks.map(b=>measure(W(b)));
+    const h1=measure(W(head1+tourne)),h2=measure(W(head2+end));
+    let s=0,acc=h1;while(s<blocks.length-1&&acc+hb[s]<=LIMIT){acc+=hb[s];s++;}
+    const rest=hb.slice(s).reduce((a,b)=>a+b,0);
+    if(s>0&&h2+rest<=LIMIT||mode.includes("compact2"))
+      return W(head1+blocks.slice(0,s).join("")+tourne)+W(head2+blocks.slice(s).join("")+end);
+  }
+}
+function corrHTML(u){
+  return `<div class="sheet corr"><div class="sh-head">${LOGO}<div class="nb">CORRIGÉ · UNITÉ ${u.n}</div></div><div class="sh-title" style="font-size:16pt">${u.t} — solucionario para la maestra</div>
+   ${u.fie.map((F,k)=>`<h3>FIE ${k+1}</h3><ol>${F.ex.map(e=>`<li>(${e.pts} pts) ${answers(exSpec(u,e),e.n)}</li>`).join("")}</ol>`).join("")}
+   <h3>Fiches 1-10</h3><ol>${u.fiches.map(f=>`<li><b>${f.t}</b> : ${answers(f,0)}</li>`).join("")}</ol></div>`;
+}
+function doPrint(h){$("#print-area").innerHTML=h;setTimeout(()=>window.print(),200);}
+window.addEventListener("afterprint",()=>{$("#print-area").innerHTML=""});
+function printUnit(id,what){
+  const u=getU(id);
+  requireUnlock(()=>{
+    let h="";
+    if(what==="all")h=u.fiches.map((_,k)=>ficheHTML(u,k)).join("");
+    else if(what==="fie1")h=fieHTML(u,0);else if(what==="fie2")h=fieHTML(u,1);
+    else if(what==="corr")h=corrHTML(u);else if(what[0]==="f")h=ficheHTML(u,+what.slice(1));
+    doPrint(h);if(location.hash.startsWith("#/unite/"))rerender();
+  },"Mot de passe pour imprimer. / Contraseña para imprimir.");
+}
+
+/* =========================================================
+   Notes
+   ========================================================= */
+function entry(sid,un){return db.notes[sid]?.[un];}
+function gradeOf(sid,un){
+  const e=entry(sid,un);if(!e)return null;
+  const parts=[];const l=e.l||[];const r=RUB.every((_,i)=>l[i]>0)?RUB.reduce((s,_,i)=>s+l[i],0)/RUB.length*2.5:null;
+  if(r!=null)parts.push(r);if(e.f1!=null&&e.f1!=="")parts.push(+e.f1);if(e.f2!=null&&e.f2!=="")parts.push(+e.f2);
+  if(!parts.length)return null;return {v:parts.reduce((s,x)=>s+x,0)/parts.length,partial:parts.length<3,r};
+}
+function qual(v){if(v==null)return "";if(v<5)return "IN";if(v<6)return "SU";if(v<7)return "BI";if(v<9)return "NT";return "SB";}
+const qualNom={IN:"Insuficiente",SU:"Suficiente",BI:"Bien",NT:"Notable",SB:"Sobresaliente"};
+const qualCol={IN:"#f4a493",SU:"#f6d27f",BI:"#c4e3a8",NT:"#9fd6cf",SB:"#a9c5ee"};
+function fmt(v){return v==null||v===""?"–":(Math.round(v*10)/10).toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1})}
+function heat(v){if(v==null||v==="")return `<span class="small">–</span>`;return `<span class="heat" style="background:${qualCol[qual(+v)]}">${fmt(+v)}</span>`;}
+function avg(a){a=a.filter(x=>x!=null&&x!=="").map(Number);return a.length?a.reduce((s,x)=>s+x,0)/a.length:null;}
+function sAvg(sid,un){return avg(UNITS.filter(u=>un==="all"||u.id===un).map(u=>{const g=gradeOf(sid,u.id);return g?g.v:null}));}
+
+/* =========================================================
+   Espace Mathilde
+   ========================================================= */
+function vProf(){
+  if(!isUnlocked()) return `<div class="view"><section class="block"><div class="wrap" style="max-width:640px;text-align:center;padding-top:40px">
+    <div style="font-size:70px">🇫🇷🔒</div><h2 class="sec">Espace de Mathilde${es("Área privada de Mathilde","lg")}</h2>
+    <p class="sub" style="margin:0 auto 22px">Élèves de 2º A, 2º B et 2º C, notes des FIE, rubriques, fiches faites et résumé par classe.${es("Alumnado de 2.º A, B y C, notas de las FIE, rúbricas, fichas hechas y resumen por clase.")}</p>
+    <button class="btn green" id="openPw">Déverrouiller ✨ <small>/ desbloquear</small></button></div></section></div>`;
+  const tabs=[["eleves","👧 Élèves","Alumnado"],["evaluer","✍️ Évaluer","Evaluar"],["resume","📊 Résumé","Resumen"],["horaire","🗓️ Horaire","Horario"],["sauvegarde","💾 Sauvegarde","Copia de seguridad"]];
+  const body={eleves:tabEleves,evaluer:tabEvaluer,resume:tabResume,horaire:()=>`<div class="card">${horTable(false)}<div class="legend" style="margin-top:10px"><span><i style="background:#ffe1cc"></i>Français 2º</span><span><i style="background:#e4e1f3"></i>Français Infantil</span><span><i style="background:#f9d9d3"></i>No lectiva</span></div></div>`,sauvegarde:tabSauvegarde}[ui.tab]||tabEleves;
+  const tot=CLASSES.reduce((a,c)=>a+db.eleves[c.id].length,0);
+  return `<div class="view"><section class="block"><div class="wrap">
+    <div style="display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:18px"><div><span class="kicker">Bonjour Mathilde !</span><h2 class="sec" style="margin:0">Espace privé <span class="hand">${tot} élèves</span>${es("Área privada · "+tot+" alumnos","lg")}</h2></div>
+    <button class="btn sm ghost" id="lockBtn" style="margin-left:auto">🔒 Verrouiller <small>/ bloquear</small></button></div>
+    <div class="tabs">${tabs.map(([k,l,e])=>`<button data-tab="${k}" class="${ui.tab===k?"on":""}">${l}<span class="nes">${e}</span></button>`).join("")}</div>
+    ${body()}</div></section></div>`;
+}
+function classTabs(cur,attr,all){return `<div class="classtabs">${all?`<button data-${attr}="all" class="${cur==="all"?"on":""}" style="--cls:var(--ink)">Toutes <small style="font-family:var(--f-body);font-size:12px">/ todas</small></button>`:""}${CLASSES.map(c=>`<button data-${attr}="${c.id}" class="${cur===c.id?"on":""}" style="--cls:${c.col}">${c.nom} <small style="font-family:var(--f-body);font-size:12px;opacity:.8">(${db.eleves[c.id].length})</small></button>`).join("")}</div>`;}
+function tabEleves(){
+  const list=db.eleves[ui.cls],c=clsOf(ui.cls);
+  return `<div class="toolbar">${classTabs(ui.cls,"cls")}</div><div class="dgrid">
+   <div class="card" style="grid-column:span 7"><h4><span class="ic">👧</span><span class="hb">Élèves de ${c.nom}${es("Alumnado de "+c.nom)}</span></h4>
+    ${list.length?`<div class="slist">${list.map((s,i)=>`<div class="srow"><span class="n">${i+1}</span><input value="${esc(s.nom)}" data-ren="${s.id}" aria-label="Nom"><button class="iconbtn" data-up="${s.id}" title="Monter">↑</button><button class="iconbtn" data-del="${s.id}" title="Supprimer">🗑️</button></div>`).join("")}</div>`:`<div class="empty"><div class="big">🧒</div>Aucun élève pour l’instant.${es("Todavía no hay alumnos.","nob")}</div>`}
+    <p class="small">Le numéro à gauche est le numéro de liste (celui des FIE).${es("El número de la izquierda es el número de lista (el de las FIE).")}</p></div>
+   <div class="card" style="grid-column:span 5"><h4><span class="ic">➕</span><span class="hb">Ajouter${es("Añadir")}</span></h4>
+    <div style="display:flex;gap:8px"><input class="field" id="addName" placeholder="Prénom Nom"><button class="btn sm green" id="addOne">Ajouter</button></div>
+    <h4 style="margin-top:20px"><span class="ic">📋</span><span class="hb">Coller une liste${es("Pegar una lista (uno por línea)")}</span></h4>
+    <textarea class="field" id="bulk" rows="7" placeholder="Un élève par ligne / un alumno por línea"></textarea>
+    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="btn sm sky" id="addBulk">Ajouter la liste <small>/ añadir</small></button><button class="btn sm ghost" id="sortAZ">Trier A → Z</button></div></div></div>`;
+}
+function tabEvaluer(){
+  const u=getU(ui.un)||UNITS[0];ui.un=u.id;const list=db.eleves[ui.cls],c=clsOf(ui.cls);
+  const gs=list.map(s=>gradeOf(s.id,u.id)).filter(Boolean);
+  const col=k=>avg(list.map(s=>entry(s.id,u.id)?.[k]));
+  return `<div class="toolbar">${classTabs(ui.cls,"cls")}</div>
+  <div class="toolbar"><select class="field" id="unSel">${UNITS.map(x=>`<option value="${x.id}" ${x.id===u.id?"selected":""}>Unité ${x.n} · ${x.t} (${TRI[x.tri-1].fr})</option>`).join("")}</select>
+   <button class="btn sm" id="showRub">📋 Rubrique</button><button class="btn sm red" data-print="fie1" data-id="${u.id}">📝 FIE 1</button><button class="btn sm red" data-print="fie2" data-id="${u.id}">📝 FIE 2</button><button class="btn sm" data-print="corr" data-id="${u.id}">🔑 Corrigé</button></div>
+  <div class="stats">
+   <div class="stat" style="--cls:${c.col}"><div class="k">Moyenne ${c.nom} · unité ${u.n}<span class="es nob">Media</span></div><div class="v">${fmt(avg(gs.map(g=>g.v)))}</div><div class="sv"><span>FIE 1 : ${fmt(col("f1"))}</span><span>FIE 2 : ${fmt(col("f2"))}</span></div></div>
+   <div class="stat"><div class="k">Évalués<span class="es nob">Evaluados</span></div><div class="v">${gs.length}<span style="font-size:22px;color:var(--ink2)">/${list.length}</span></div></div>
+   <div class="stat"><div class="k">Fiches faites (moyenne)<span class="es nob">Fichas hechas</span></div><div class="v">${fmt(col("fi"))}<span style="font-size:22px;color:var(--ink2)">/10</span></div></div></div>
+  <div id="rubBox" style="display:none;margin-bottom:16px" class="card">${rubTable()}</div>
+  ${list.length?`<div class="tbl-scroll"><table class="eval"><thead><tr><th>Nº · Élève<span class="es nob">Alumno/a</span></th>${RUB.map(r=>`<th>${r.c}<span class="es nob">${r.ce}</span></th>`).join("")}<th>FIE 1<span class="es nob">/10</span></th><th>FIE 2<span class="es nob">/10</span></th><th>Fiches<span class="es nob">hechas</span></th><th>Note<span class="es nob">Nota</span></th><th>Observations</th></tr></thead><tbody>
+  ${list.map((s,si)=>{const e=entry(s.id,u.id)||{l:[]};const g=gradeOf(s.id,u.id);
+   return `<tr><td>${si+1}. ${esc(s.nom)}</td>${RUB.map((r,ci)=>`<td><div class="lvls">${[1,2,3,4].map(n=>`<button class="l${n} ${(e.l||[])[ci]===n?"on":""}" data-sid="${s.id}" data-ci="${ci}" data-n="${n}" title="${esc(r.d[n-1])}">${n}</button>`).join("")}</div></td>`).join("")}
+   <td><input class="numin" type="text" inputmode="decimal" placeholder="/10" data-fie="f1" data-s="${s.id}" value="${e.f1??""}"></td><td><input class="numin" type="text" inputmode="decimal" placeholder="/10" data-fie="f2" data-s="${s.id}" value="${e.f2??""}"></td>
+   <td><div class="stepper"><button data-fi="-1" data-s="${s.id}">−</button><b>${e.fi||0}</b><button data-fi="1" data-s="${s.id}">+</button></div></td>
+   <td><span class="grade"><b>${g?fmt(g.v):"–"}</b>${g?(g.partial?`<span class="qual" style="background:var(--paper2)">partielle</span>`:`<span class="qual q-${qual(g.v)}">${qual(g.v)}</span>`):""}</span></td>
+   <td><textarea class="obs" rows="1" data-obs="${s.id}" placeholder="…">${esc(e.o||"")}</textarea></td></tr>`}).join("")}</tbody></table></div>
+   <p class="small">💡 Note = moyenne de FIE 1, FIE 2 et rubrique (« partielle » tant qu’il en manque). Tout s’enregistre dans ce navigateur.${es("Nota = media de FIE 1, FIE 2 y rúbrica («parcial» mientras falte alguna). Todo se guarda en este navegador.")}</p>`
+  :`<div class="empty"><div class="big">🧒</div>Aucun élève dans ${c.nom}.${es("No hay alumnos en "+c.nom+".","nob")}</div>`}`;
+}
+function tabResume(){
+  const uns=UNITS.filter(u=>ui.sumUn==="all"||u.id===ui.sumUn),clsList=ui.sumCls==="all"?CLASSES:[clsOf(ui.sumCls)];
+  const any=CLASSES.some(c=>db.eleves[c.id].length);
+  const cst=CLASSES.map(c=>{const st=db.eleves[c.id];const a=st.map(s=>sAvg(s.id,ui.sumUn));const dist={IN:0,SU:0,BI:0,NT:0,SB:0};a.forEach(v=>{if(v!=null)dist[qual(v)]++});return {c,a:avg(a),dist,n:a.filter(v=>v!=null).length,tot:st.length}});
+  return `<div class="toolbar">${classTabs(ui.sumCls,"scls",true)}
+   <select class="field" id="unSum"><option value="all" ${ui.sumUn==="all"?"selected":""}>Toute l’année / Todo el curso</option>${UNITS.map(u=>`<option value="${u.id}" ${ui.sumUn===u.id?"selected":""}>Unité ${u.n} (${TRI[u.tri-1].fr})</option>`).join("")}</select>
+   <button class="btn sm sky" id="csvBtn">⬇️ CSV (Excel)</button><button class="btn sm sun" id="printSum">🖨️ Imprimer</button></div>
+  ${!any?`<div class="empty"><div class="big">📊</div>Ajoute des élèves et des notes.${es("Añade alumnado y notas.","nob")}</div>`:`
+  <div class="stats">${cst.map(s=>`<div class="stat" style="--cls:${s.c.col}"><div class="k">${s.c.nom} · ${s.n}/${s.tot} évalués</div><div class="v" style="color:${s.c.col}">${fmt(s.a)}</div>
+   <div class="dist">${Object.keys(s.dist).map(k=>s.dist[k]?`<i style="width:${s.dist[k]/Math.max(1,s.n)*100}%;background:${qualCol[k]}" title="${qualNom[k]}: ${s.dist[k]}"></i>`:"").join("")}</div></div>`).join("")}</div>
+  <div class="legend">${Object.keys(qualCol).map(k=>`<span><i style="background:${qualCol[k]}"></i>${k} · ${qualNom[k]}</span>`).join("")}</div>
+  <div class="card" style="padding:12px;margin-top:14px"><div class="tbl-scroll" style="max-height:640px;overflow:auto"><table class="sum"><thead><tr><th style="text-align:left;left:0;z-index:2">Nº · Élève</th>${uns.map(u=>`<th>U${u.n} FIE 1</th><th>U${u.n} FIE 2</th><th>U${u.n} note</th>`).join("")}<th>Moyenne</th><th>Calif.</th></tr></thead><tbody>
+  ${clsList.map(c=>{const st=db.eleves[c.id];const span=uns.length*3+3;if(!st.length)return `<tr class="cls"><td colspan="${span}" style="color:${c.col}">${c.nom} — aucun élève</td></tr>`;
+   const rows=st.map((s,i)=>{const a=sAvg(s.id,ui.sumUn);return `<tr><td class="nm">${i+1}. ${esc(s.nom)}</td>${uns.map(u=>{const e=entry(s.id,u.id)||{};const g=gradeOf(s.id,u.id);return `<td>${heat(e.f1)}</td><td>${heat(e.f2)}</td><td><b>${g?heat(g.v):"–"}</b></td>`}).join("")}<td><b>${heat(a)}</b></td><td>${a!=null?`<span class="qual q-${qual(a)}">${qual(a)}</span>`:""}</td></tr>`}).join("");
+   const ca=avg(st.map(s=>sAvg(s.id,ui.sumUn)));
+   return `<tr class="cls"><td colspan="${span}" style="color:${c.col}">● ${c.nom}</td></tr>${rows}<tr class="avg"><td class="nm" style="background:#f8f6e3">Moyenne ${c.nom}</td>${uns.map(u=>`<td>${heat(avg(st.map(s=>entry(s.id,u.id)?.f1)))}</td><td>${heat(avg(st.map(s=>entry(s.id,u.id)?.f2)))}</td><td>${heat(avg(st.map(s=>gradeOf(s.id,u.id)?.v)))}</td>`).join("")}<td>${heat(ca)}</td><td>${ca!=null?`<span class="qual q-${qual(ca)}">${qual(ca)}</span>`:""}</td></tr>`}).join("")}
+  </tbody></table></div></div>`}`;
+}
+function tabSauvegarde(){
+  return `<div class="dgrid">
+   <div class="card"><h4><span class="ic">💾</span><span class="hb">Exporter${es("Exportar copia")}</span></h4><p class="small" style="font-size:14.5px">Les données restent dans ce navigateur. Télécharge une copie régulièrement.${es("Los datos se quedan en este navegador. Descarga una copia a menudo.")}</p><button class="btn sky" id="expJson">⬇️ Sauvegarde (.json)</button></div>
+   <div class="card"><h4><span class="ic">📂</span><span class="hb">Importer${es("Importar")}</span></h4><p class="small" style="font-size:14.5px">Remplace les données actuelles.${es("Sustituye los datos actuales.")}</p><input type="file" id="impFile" accept=".json,application/json" class="field"></div>
+   <div class="card"><h4><span class="ic">📊</span><span class="hb">Excel / Global Educa</span></h4><button class="btn green" id="csvAll">⬇️ CSV</button></div>
+   <div class="card"><h4><span class="ic">🧨</span><span class="hb">Réinitialiser${es("Reiniciar")}</span></h4><button class="btn ghost" id="resetAll" style="border-color:var(--red);color:var(--red)">Tout effacer</button></div></div>`;
+}
+function download(name,content,type){const b=new Blob([content],{type});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);}
+function csvExport(){
+  const sep=";",q=s=>`"${String(s).replace(/"/g,'""')}"`,f=v=>v==null||v===""?"":fmt(+v);
+  const head=["Clase","Nº","Alumno/a"];UNITS.forEach(u=>head.push(`U${u.n} FIE1`,`U${u.n} FIE2`,`U${u.n} rúbrica`,`U${u.n} fichas`,`U${u.n} nota`));head.push("Media curso","Calificación");
+  const rows=[head.map(q).join(sep)];
+  CLASSES.forEach(c=>db.eleves[c.id].forEach((s,i)=>{const r=[c.nom,i+1,s.nom];UNITS.forEach(u=>{const e=entry(s.id,u.id)||{};const g=gradeOf(s.id,u.id);r.push(f(e.f1),f(e.f2),g&&g.r!=null?fmt(g.r):"",e.fi||0,g?fmt(g.v):"")});const a=sAvg(s.id,"all");r.push(f(a),a!=null?qualNom[qual(a)]:"");rows.push(r.map(q).join(sep));}));
+  download("mathilde-francais-notas.csv","\uFEFF"+rows.join("\r\n"),"text/csv;charset=utf-8");
+}
+function printSummary(){
+  const uns=UNITS.filter(u=>ui.sumUn==="all"||u.id===ui.sumUn),clsList=ui.sumCls==="all"?CLASSES:[clsOf(ui.sumCls)];
+  doPrint(clsList.map(c=>{const st=db.eleves[c.id];return `<div class="sheet p-sum"><div class="sh-head">${LOGO}<div class="nb">${c.nom}</div></div>
+   <table><thead><tr><th>Nº · Élève</th>${uns.map(u=>`<th>U${u.n} FIE1</th><th>U${u.n} FIE2</th><th>U${u.n}</th>`).join("")}<th>Moy.</th><th>Calif.</th></tr></thead><tbody>
+   ${st.map((s,i)=>{const a=sAvg(s.id,ui.sumUn);return `<tr><td class="nm">${i+1}. ${esc(s.nom)}</td>${uns.map(u=>{const e=entry(s.id,u.id)||{};const g=gradeOf(s.id,u.id);return `<td>${f2(e.f1)}</td><td>${f2(e.f2)}</td><td><b>${g?fmt(g.v):""}</b></td>`}).join("")}<td><b>${a!=null?fmt(a):""}</b></td><td>${a!=null?qual(a):""}</td></tr>`}).join("")}
+   </tbody></table></div>`}).join(""));
+  function f2(v){return v==null||v===""?"":fmt(+v)}
+}
+function setE(sid){db.notes[sid]=db.notes[sid]||{};return db.notes[sid][ui.un]=db.notes[sid][ui.un]||{l:[],o:"",fi:0};}
+
+/* =========================================================
+   Routeur & événements
+   ========================================================= */
+function render(){
+  const h=location.hash.replace(/^#\/?/,"")||"accueil";const [r,arg]=h.split("/");
+  document.querySelectorAll("nav.main a").forEach(a=>a.classList.toggle("on",a.dataset.r===r||(r==="unite"&&a.dataset.r==="unites")));
+  app.innerHTML=({unites:vUnites,calendrier:vCalendrier,horaire:vHoraire,curriculum:vCurriculum,prof:vProf}[r]||(r==="unite"?()=>vUnite(arg):vAccueil))();
+  $("#nav").classList.remove("open");
+}
+function rerender(){const y=window.scrollY;render();window.scrollTo(0,y);}
+window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0)});
+$("#burger").onclick=()=>$("#nav").classList.toggle("open");
+app.addEventListener("click",e=>{
+  const t=e.target.closest("button, a");if(!t)return;const d=t.dataset;
+  if(d.show){openShow(d.show);return}
+  if(d.print){printUnit(d.id,d.print);return}
+  if(d.qz){const ok=d.v===d.a;t.parentNode.querySelectorAll("button").forEach(b=>b.classList.remove("ok","ko"));t.classList.add(ok?"ok":"ko");$("#fb-"+d.qz).textContent=ok?"✅":"❌";return}
+  if(t.id==="openPw"){requireUnlock(()=>render(),"Mot de passe de l’espace privé. / Contraseña del área privada.");return}
+  if(t.id==="lockBtn"){sset("mf_unlock",null);toast("Espace verrouillé 🔒");render();return}
+  if(d.tab){e.preventDefault();ui.tab=d.tab;saveUi();rerender();return}
+  if(d.cls){ui.cls=d.cls;saveUi();rerender();return}
+  if(d.scls){ui.sumCls=d.scls;saveUi();rerender();return}
+  if(t.id==="addOne"){const v=$("#addName").value.trim();if(!v)return;db.eleves[ui.cls].push({id:uid(),nom:v});save();rerender();setTimeout(()=>$("#addName")&&$("#addName").focus(),20);return}
+  if(t.id==="addBulk"){const L=$("#bulk").value.split(/\r?\n/).map(s=>s.replace(/\t/g," ").trim()).filter(Boolean);if(!L.length)return;L.forEach(n=>db.eleves[ui.cls].push({id:uid(),nom:n}));save();toast(L.length+" élève(s) ajouté(s) ✨");rerender();return}
+  if(t.id==="sortAZ"){db.eleves[ui.cls].sort((a,b)=>a.nom.localeCompare(b.nom,"es"));save();rerender();return}
+  if(d.del){const s=db.eleves[ui.cls].find(x=>x.id===d.del);if(s&&confirm(`Supprimer ${s.nom} et ses notes ?`)){db.eleves[ui.cls]=db.eleves[ui.cls].filter(x=>x.id!==s.id);delete db.notes[s.id];save();rerender();}return}
+  if(d.up){const l=db.eleves[ui.cls],i=l.findIndex(x=>x.id===d.up);if(i>0){[l[i-1],l[i]]=[l[i],l[i-1]];save();rerender();}return}
+  if(d.sid){const en=setE(d.sid);en.l=en.l||[];const v=+d.n;en.l[+d.ci]=en.l[+d.ci]===v?0:v;save();rerender();return}
+  if(d.fi){const en=setE(d.s);en.fi=Math.max(0,Math.min(10,(en.fi||0)+(+d.fi)));save();rerender();return}
+  if(t.id==="showRub"){const b=$("#rubBox");b.style.display=b.style.display==="none"?"block":"none";return}
+  if(t.id==="csvBtn"||t.id==="csvAll"){csvExport();return}
+  if(t.id==="printSum"){printSummary();return}
+  if(t.id==="expJson"){download(`mathilde-francais-sauvegarde-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify(db,null,1),"application/json");toast("Sauvegarde téléchargée 💾");return}
+  if(t.id==="resetAll"){if(confirm("Effacer TOUS les élèves et TOUTES les notes ?")&&confirm("Vraiment ? / ¿Seguro?")){db={eleves:{"2A":[],"2B":[],"2C":[]},notes:{},ver:1};save();rerender();}return}
+});
+app.addEventListener("change",e=>{
+  const t=e.target,d=t.dataset;
+  if(t.id==="unSel"){ui.un=t.value;saveUi();rerender();return}
+  if(t.id==="unSum"){ui.sumUn=t.value;saveUi();rerender();return}
+  if(d.fie){const en=setE(d.s);let v=t.value.trim().replace(",",".");if(v===""){delete en[d.fie]}else{v=+v;if(isNaN(v)){toast("Note invalide");return}v=Math.max(0,Math.min(10,v));en[d.fie]=v;}save();setTimeout(rerender,0);toast("Note enregistrée");return}
+  if(d.ren){const s=CLASSES.flatMap(c=>db.eleves[c.id]).find(x=>x.id===d.ren);if(s){s.nom=t.value.trim()||s.nom;save();toast("Nom modifié");}return}
+  if(d.obs){const en=setE(d.obs);en.o=t.value;save();toast("Observation enregistrée");return}
+  if(t.id==="impFile"&&t.files[0]){const r=new FileReader();r.onload=()=>{try{const x=JSON.parse(r.result);if(!x.eleves||!x.notes)throw 0;["2A","2B","2C"].forEach(k=>x.eleves[k]=x.eleves[k]||[]);db=x;save();toast("Sauvegarde importée ✅");rerender();}catch(err){toast("Fichier invalide ❌")}};r.readAsText(t.files[0]);return}
+});
+app.addEventListener("keydown",e=>{if(e.target.id==="addName"&&e.key==="Enter")$("#addOne").click()});
+render();
+
+</script>
+</body>
+</html>
